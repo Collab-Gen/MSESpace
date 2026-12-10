@@ -2,12 +2,12 @@
 <h2>MSESpace: Benchmarking Multi-Shot Video Editing</h2>
 
 **Jiayang Xu**<sup>1,&#42;</sup> · **Majun Zhang**<sup>1,&#42;</sup> · **Xiaoda Yang**<sup>1</sup> · **Jinting Wang**<sup>2</sup> · **Sashuai Zhou**<sup>1</sup><br>
-**Zehan Wang**<sup>1,‡</sup> · **Siyu Chen**<sup>1</sup> · **Changhao Pan**<sup>1</sup> · **Chenyuhao Wen**<sup>1</sup> · **Fan Zhuo**<sup>1</sup> · **Zhou Zhao**<sup>1,†</sup>
+**Zehan Wang**<sup>1</sup> · **Siyu Chen**<sup>1</sup> · **Changhao Pan**<sup>1</sup> · **Chenyuhao Wen**<sup>1</sup> · **Fan Zhuo**<sup>1</sup> · **Zhou Zhao**<sup>1,†</sup>
 
 <sup>1</sup> Zhejiang University, Hangzhou, China<br>
 <sup>2</sup> The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China
 
-<sup>&#42;</sup> Equal Contribution &emsp; <sup>‡</sup> Project Leader &emsp; <sup>†</sup> Corresponding Author
+<sup>&#42;</sup> Equal Contribution &emsp; <sup>†</sup> Corresponding Author
 
 Contact: [jiayangxu@zju.edu.cn](mailto:jiayangxu@zju.edu.cn), [zhaozhou@zju.edu.cn](mailto:zhaozhou@zju.edu.cn)
 
@@ -26,7 +26,7 @@ using **Qwen3.5-9B** for local visual-language scoring.
 
 ## News
 
-- **[2026.12.8]** 🚀 The MSESpace code is now available!
+- **[2026.12.10]** 🚀 The MSESpace code is now available!
 - **[2026.12.1]** 🎉 MSESpace has been accepted to **AAAI 2027**!
 
 ## Dataset
