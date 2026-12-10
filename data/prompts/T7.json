@@ -1,0 +1,5108 @@
+[
+  {
+    "sample_id": "00002_T7_0000",
+    "video_id": "00002",
+    "source_video": "00002.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 38
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 39,
+        "frame_end": 131
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 132,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Red toy train with round white headlights, the protagonist, pulling green and purple carriages, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small green wind-up robot with yellow eyes, background character, appears in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "Train tracks",
+      "Building-block station",
+      "Blue arch bridge",
+      "Colorful block buildings",
+      "Plastic trees",
+      "Mini street lamps",
+      "Green train carriage",
+      "Purple train carriage",
+      "Paper airplane",
+      "Central plaza with fountain",
+      "Second building-block station",
+      "Wooden floor"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The train crosses the blue arch bridge while the green wind-up robot passes behind it., then The red toy train starts from the striped block station on the wooden floor., then The train circles the plaza with lamps and stops at the second station..",
+      "target_phrase": "shots reordered to 2, 1, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00002_T5_0000",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00002_T7_0001",
+    "video_id": "00002",
+    "source_video": "00002.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 38
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 39,
+        "frame_end": 131
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 132,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Red toy train with round white headlights, the protagonist, pulling green and purple carriages, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small green wind-up robot with yellow eyes, background character, appears in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "Train tracks",
+      "Building-block station",
+      "Blue arch bridge",
+      "Colorful block buildings",
+      "Plastic trees",
+      "Mini street lamps",
+      "Green train carriage",
+      "Purple train carriage",
+      "Paper airplane",
+      "Central plaza with fountain",
+      "Second building-block station",
+      "Wooden floor"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 1, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The train circles the plaza with lamps and stops at the second station., then The red toy train starts from the striped block station on the wooden floor., then The train crosses the blue arch bridge while the green wind-up robot passes behind it..",
+      "target_phrase": "shots reordered to 3, 1, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          1,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00002_T5_0001",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00004_T7_0002",
+    "video_id": "00004",
+    "source_video": "00004.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 137,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "Sunflower seedling that shows significant growth across shots, from emerging cotyledons to four large leaves with central bud, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small black bee that flies around the sunflower seedling, dynamic background entity, appears in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Gardener's shadow with hat visible through greenhouse glass, static background entity, appears in shot 2"
+      }
+    ],
+    "key_objects": [
+      "向日葵幼苗",
+      "陶土花盆",
+      "喷壶",
+      "温室玻璃",
+      "湿润泥土"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The seedling is misted in its terracotta pot while a bee circles nearby., then The sunflower seedling emerges from dark moist soil with water droplets glistening., then The overhead pot view shows four green leaves and a central bud as sunlight moves across them..",
+      "target_phrase": "shots reordered to 2, 1, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00004_T5_0002",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00004_T7_0003",
+    "video_id": "00004",
+    "source_video": "00004.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 137,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "Sunflower seedling that shows significant growth across shots, from emerging cotyledons to four large leaves with central bud, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small black bee that flies around the sunflower seedling, dynamic background entity, appears in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Gardener's shadow with hat visible through greenhouse glass, static background entity, appears in shot 2"
+      }
+    ],
+    "key_objects": [
+      "向日葵幼苗",
+      "陶土花盆",
+      "喷壶",
+      "温室玻璃",
+      "湿润泥土"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 2, 1. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The overhead pot view shows four green leaves and a central bud as sunlight moves across them., then The seedling is misted in its terracotta pot while a bee circles nearby., then The sunflower seedling emerges from dark moist soil with water droplets glistening..",
+      "target_phrase": "shots reordered to 3, 2, 1",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          2,
+          1
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00004_T5_0003",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00006_T7_0004",
+    "video_id": "00006",
+    "source_video": "00006.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Brown squirrel with bushy tail wearing blue scarf, main character, holds acorn basket, appears in shots 1 and 4"
+      },
+      {
+        "id": "A2",
+        "desc": "Chubby gray raccoon with black facial markings and ringed tail, main character, appears in shots 2 and 4"
+      },
+      {
+        "id": "A3",
+        "desc": "Brown fawn with white spots and large ears, main character, appears in shots 3 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Small yellow bird and green frog, dynamic background entities, appear in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "acorn basket",
+      "tree hollow",
+      "acorn",
+      "mushrooms",
+      "tree roots",
+      "red berries",
+      "stream stones",
+      "stream water",
+      "white wildflower",
+      "grass blades",
+      "butterfly",
+      "autumn leaves",
+      "forest rocks"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The gray raccoon washes red berries in the blue stream., then The squirrel catches an acorn near the tree hollow and basket., then The spotted fawn lowers its head to smell the white wildflower., then The forest animals gather around the flower and wave together..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00006_T5_0004",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00006_T7_0005",
+    "video_id": "00006",
+    "source_video": "00006.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Brown squirrel with bushy tail wearing blue scarf, main character, holds acorn basket, appears in shots 1 and 4"
+      },
+      {
+        "id": "A2",
+        "desc": "Chubby gray raccoon with black facial markings and ringed tail, main character, appears in shots 2 and 4"
+      },
+      {
+        "id": "A3",
+        "desc": "Brown fawn with white spots and large ears, main character, appears in shots 3 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Small yellow bird and green frog, dynamic background entities, appear in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "acorn basket",
+      "tree hollow",
+      "acorn",
+      "mushrooms",
+      "tree roots",
+      "red berries",
+      "stream stones",
+      "stream water",
+      "white wildflower",
+      "grass blades",
+      "butterfly",
+      "autumn leaves",
+      "forest rocks"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 2, 1, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The spotted fawn lowers its head to smell the white wildflower., then The gray raccoon washes red berries in the blue stream., then The squirrel catches an acorn near the tree hollow and basket., then The forest animals gather around the flower and wave together..",
+      "target_phrase": "shots reordered to 3, 2, 1, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          2,
+          1,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00006_T5_0005",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00006_T7_0006",
+    "video_id": "00006",
+    "source_video": "00006.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Brown squirrel with bushy tail wearing blue scarf, main character, holds acorn basket, appears in shots 1 and 4"
+      },
+      {
+        "id": "A2",
+        "desc": "Chubby gray raccoon with black facial markings and ringed tail, main character, appears in shots 2 and 4"
+      },
+      {
+        "id": "A3",
+        "desc": "Brown fawn with white spots and large ears, main character, appears in shots 3 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Small yellow bird and green frog, dynamic background entities, appear in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "acorn basket",
+      "tree hollow",
+      "acorn",
+      "mushrooms",
+      "tree roots",
+      "red berries",
+      "stream stones",
+      "stream water",
+      "white wildflower",
+      "grass blades",
+      "butterfly",
+      "autumn leaves",
+      "forest rocks"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 1, 2, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The forest animals gather around the flower and wave together., then The squirrel catches an acorn near the tree hollow and basket., then The gray raccoon washes red berries in the blue stream., then The spotted fawn lowers its head to smell the white wildflower..",
+      "target_phrase": "shots reordered to 4, 1, 2, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00006_T5_0006",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00009_T7_0007",
+    "video_id": "00009",
+    "source_video": "00009.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 84
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 85,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "戴棕色贝雷帽、穿蓝绿色夹克的中年男性街头画家，主角，出现在镜头1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "远处模糊的行人群体，穿着各色服装，背景动态实体，出现在镜头1和3"
+      },
+      {
+        "id": "A1",
+        "desc": "灰黑色鸽子群体，在画家附近地面活动，出现在镜头1和2"
+      }
+    ],
+    "key_objects": [
+      "画架",
+      "画板",
+      "调色板",
+      "画笔",
+      "折叠椅",
+      "喷泉",
+      "路灯",
+      "鹅卵石地面",
+      "带柱廊的古典建筑",
+      "橙红色建筑立面",
+      "溶剂罐"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The painter adds watercolor detail near the fountain while pigeons move on the cobblestones., then The street painter works at the easel in the plaza with pigeons and distant pedestrians., then The painter presents the finished plaza painting against the classical building backdrop..",
+      "target_phrase": "shots reordered to 2, 1, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00009_T5_0007",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00009_T7_0008",
+    "video_id": "00009",
+    "source_video": "00009.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 84
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 85,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "戴棕色贝雷帽、穿蓝绿色夹克的中年男性街头画家，主角，出现在镜头1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "远处模糊的行人群体，穿着各色服装，背景动态实体，出现在镜头1和3"
+      },
+      {
+        "id": "A1",
+        "desc": "灰黑色鸽子群体，在画家附近地面活动，出现在镜头1和2"
+      }
+    ],
+    "key_objects": [
+      "画架",
+      "画板",
+      "调色板",
+      "画笔",
+      "折叠椅",
+      "喷泉",
+      "路灯",
+      "鹅卵石地面",
+      "带柱廊的古典建筑",
+      "橙红色建筑立面",
+      "溶剂罐"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 1, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The painter presents the finished plaza painting against the classical building backdrop., then The street painter works at the easel in the plaza with pigeons and distant pedestrians., then The painter adds watercolor detail near the fountain while pigeons move on the cobblestones..",
+      "target_phrase": "shots reordered to 3, 1, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          1,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00009_T5_0008",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00012_T7_0009",
+    "video_id": "00012",
+    "source_video": "00012.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 50
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 51,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 97,
+        "frame_end": 133
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 134,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of nighttime commuters with dark umbrellas, main group subject, appearing in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Food-delivery scooter rider in bright yellow jacket, dynamic background entity, appearing in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Bus passengers boarding and exiting, background entities, appearing in shot 2"
+      },
+      {
+        "id": "B3",
+        "desc": "Pedestrians with colorful umbrellas crossing intersection, background entities, appearing in shot 4"
+      }
+    ],
+    "key_objects": [
+      "地铁入口",
+      "公交车",
+      "出租车灯牌",
+      "斑马线",
+      "霓虹广告牌"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: A yellow-jacket delivery scooter passes the bus stop as passengers move around the bus., then Night commuters with umbrellas move through the wet neon transit entrance., then Rain falls across taxis, umbrellas, and glowing billboards in the intersection., then Pedestrians with colorful umbrellas cross the reflective night street..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00012_T5_0009",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00012_T7_0010",
+    "video_id": "00012",
+    "source_video": "00012.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 50
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 51,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 97,
+        "frame_end": 133
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 134,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of nighttime commuters with dark umbrellas, main group subject, appearing in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Food-delivery scooter rider in bright yellow jacket, dynamic background entity, appearing in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Bus passengers boarding and exiting, background entities, appearing in shot 2"
+      },
+      {
+        "id": "B3",
+        "desc": "Pedestrians with colorful umbrellas crossing intersection, background entities, appearing in shot 4"
+      }
+    ],
+    "key_objects": [
+      "地铁入口",
+      "公交车",
+      "出租车灯牌",
+      "斑马线",
+      "霓虹广告牌"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 1, 2, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Rain falls across taxis, umbrellas, and glowing billboards in the intersection., then Night commuters with umbrellas move through the wet neon transit entrance., then A yellow-jacket delivery scooter passes the bus stop as passengers move around the bus., then Pedestrians with colorful umbrellas cross the reflective night street..",
+      "target_phrase": "shots reordered to 3, 1, 2, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          1,
+          2,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00012_T5_0010",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00012_T7_0011",
+    "video_id": "00012",
+    "source_video": "00012.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 50
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 51,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 97,
+        "frame_end": 133
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 134,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of nighttime commuters with dark umbrellas, main group subject, appearing in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Food-delivery scooter rider in bright yellow jacket, dynamic background entity, appearing in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Bus passengers boarding and exiting, background entities, appearing in shot 2"
+      },
+      {
+        "id": "B3",
+        "desc": "Pedestrians with colorful umbrellas crossing intersection, background entities, appearing in shot 4"
+      }
+    ],
+    "key_objects": [
+      "地铁入口",
+      "公交车",
+      "出租车灯牌",
+      "斑马线",
+      "霓虹广告牌"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 1, 2, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Pedestrians with colorful umbrellas cross the reflective night street., then Night commuters with umbrellas move through the wet neon transit entrance., then A yellow-jacket delivery scooter passes the bus stop as passengers move around the bus., then Rain falls across taxis, umbrellas, and glowing billboards in the intersection..",
+      "target_phrase": "shots reordered to 4, 1, 2, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00012_T5_0011",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00014_T7_0012",
+    "video_id": "00014",
+    "source_video": "00014.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Golden-red koi fish with orange and yellow scale patterns, protagonist, appears in all shots"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue dragonfly with transparent wings, secondary animal, appears in shot 2"
+      },
+      {
+        "id": "B1",
+        "desc": "Tiny figure possibly representing a little girl on stone bridge, background entity, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Lotus leaves",
+      "Cherry blossom petals",
+      "Stone bridge",
+      "Bamboo water spout",
+      "Stone lantern",
+      "Moss-covered rocks",
+      "Water ripples",
+      "Lotus stems"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The blue dragonfly hovers by the bamboo water spout as ripples spread across the pond., then The golden-red koi swims under lotus leaves near the stone bridge and lantern., then The koi circles under petals, lotus stems, and mossy rocks in the overhead view..",
+      "target_phrase": "shots reordered to 2, 1, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00014_T5_0012",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00014_T7_0013",
+    "video_id": "00014",
+    "source_video": "00014.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Golden-red koi fish with orange and yellow scale patterns, protagonist, appears in all shots"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue dragonfly with transparent wings, secondary animal, appears in shot 2"
+      },
+      {
+        "id": "B1",
+        "desc": "Tiny figure possibly representing a little girl on stone bridge, background entity, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Lotus leaves",
+      "Cherry blossom petals",
+      "Stone bridge",
+      "Bamboo water spout",
+      "Stone lantern",
+      "Moss-covered rocks",
+      "Water ripples",
+      "Lotus stems"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 2, 1. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The koi circles under petals, lotus stems, and mossy rocks in the overhead view., then The blue dragonfly hovers by the bamboo water spout as ripples spread across the pond., then The golden-red koi swims under lotus leaves near the stone bridge and lantern..",
+      "target_phrase": "shots reordered to 3, 2, 1",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          2,
+          1
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00014_T5_0013",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00015_T7_0014",
+    "video_id": "00015",
+    "source_video": "00015.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 45
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 46,
+        "frame_end": 97
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 98,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 137,
+        "frame_end": 197
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 198,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "V1",
+        "desc": "Red classic car with chrome details and whitewall tires, the vehicle protagonist, appearing in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Mechanic wearing gray clothing, supporting character, appearing in shots 1, 3, 5"
+      },
+      {
+        "id": "C2",
+        "desc": "Second mechanic wearing gray clothing, additional supporting character not mentioned in source, appearing only in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Red classic car",
+      "Garage roller door",
+      "Polishing cloth",
+      "Wrench",
+      "Chrome side mirror",
+      "Tool shelves",
+      "Workbenches",
+      "Ceiling fan",
+      "Engine bay",
+      "Work lights",
+      "Chrome valve cover",
+      "Cooling fan",
+      "Engine hoses",
+      "Whitewall tire",
+      "Chrome hubcap",
+      "Car fender"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: A mechanic polishes the chrome side mirror with a cloth., then The red classic car is established in the garage with mechanics and tool shelves., then The wrench tightens a bolt inside the engine bay., then The whitewall tire and chrome hubcap are shown in detail., then The restored car gleams under the work lights as the mechanic checks the finish..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00015_T5_0014",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00015_T7_0015",
+    "video_id": "00015",
+    "source_video": "00015.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 45
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 46,
+        "frame_end": 97
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 98,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 137,
+        "frame_end": 197
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 198,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "V1",
+        "desc": "Red classic car with chrome details and whitewall tires, the vehicle protagonist, appearing in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Mechanic wearing gray clothing, supporting character, appearing in shots 1, 3, 5"
+      },
+      {
+        "id": "C2",
+        "desc": "Second mechanic wearing gray clothing, additional supporting character not mentioned in source, appearing only in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Red classic car",
+      "Garage roller door",
+      "Polishing cloth",
+      "Wrench",
+      "Chrome side mirror",
+      "Tool shelves",
+      "Workbenches",
+      "Ceiling fan",
+      "Engine bay",
+      "Work lights",
+      "Chrome valve cover",
+      "Cooling fan",
+      "Engine hoses",
+      "Whitewall tire",
+      "Chrome hubcap",
+      "Car fender"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 2, 1, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The wrench tightens a bolt inside the engine bay., then A mechanic polishes the chrome side mirror with a cloth., then The red classic car is established in the garage with mechanics and tool shelves., then The whitewall tire and chrome hubcap are shown in detail., then The restored car gleams under the work lights as the mechanic checks the finish..",
+      "target_phrase": "shots reordered to 3, 2, 1, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          2,
+          1,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00015_T5_0015",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00015_T7_0016",
+    "video_id": "00015",
+    "source_video": "00015.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 45
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 46,
+        "frame_end": 97
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 98,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 137,
+        "frame_end": 197
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 198,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "V1",
+        "desc": "Red classic car with chrome details and whitewall tires, the vehicle protagonist, appearing in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Mechanic wearing gray clothing, supporting character, appearing in shots 1, 3, 5"
+      },
+      {
+        "id": "C2",
+        "desc": "Second mechanic wearing gray clothing, additional supporting character not mentioned in source, appearing only in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Red classic car",
+      "Garage roller door",
+      "Polishing cloth",
+      "Wrench",
+      "Chrome side mirror",
+      "Tool shelves",
+      "Workbenches",
+      "Ceiling fan",
+      "Engine bay",
+      "Work lights",
+      "Chrome valve cover",
+      "Cooling fan",
+      "Engine hoses",
+      "Whitewall tire",
+      "Chrome hubcap",
+      "Car fender"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 1, 2, 3, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The whitewall tire and chrome hubcap are shown in detail., then The red classic car is established in the garage with mechanics and tool shelves., then A mechanic polishes the chrome side mirror with a cloth., then The wrench tightens a bolt inside the engine bay., then The restored car gleams under the work lights as the mechanic checks the finish..",
+      "target_phrase": "shots reordered to 4, 1, 2, 3, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00015_T5_0016",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00015_T7_0017",
+    "video_id": "00015",
+    "source_video": "00015.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 45
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 46,
+        "frame_end": 97
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 98,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 137,
+        "frame_end": 197
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 198,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "V1",
+        "desc": "Red classic car with chrome details and whitewall tires, the vehicle protagonist, appearing in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Mechanic wearing gray clothing, supporting character, appearing in shots 1, 3, 5"
+      },
+      {
+        "id": "C2",
+        "desc": "Second mechanic wearing gray clothing, additional supporting character not mentioned in source, appearing only in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Red classic car",
+      "Garage roller door",
+      "Polishing cloth",
+      "Wrench",
+      "Chrome side mirror",
+      "Tool shelves",
+      "Workbenches",
+      "Ceiling fan",
+      "Engine bay",
+      "Work lights",
+      "Chrome valve cover",
+      "Cooling fan",
+      "Engine hoses",
+      "Whitewall tire",
+      "Chrome hubcap",
+      "Car fender"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 5, 1, 2, 3, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The restored car gleams under the work lights as the mechanic checks the finish., then The red classic car is established in the garage with mechanics and tool shelves., then A mechanic polishes the chrome side mirror with a cloth., then The wrench tightens a bolt inside the engine bay., then The whitewall tire and chrome hubcap are shown in detail..",
+      "target_phrase": "shots reordered to 5, 1, 2, 3, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          5,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00015_T5_0017",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00016_T7_0018",
+    "video_id": "00016",
+    "source_video": "00016.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 121
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 122,
+        "frame_end": 176
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 177,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "漂浮岛屿中央的蓝色发光树，主角，出现在所有镜头中"
+      }
+    ],
+    "key_objects": [
+      "蓝色发光树",
+      "漂浮岛屿",
+      "水晶石",
+      "云海",
+      "风车岛屿",
+      "发光花朵",
+      "瀑布",
+      "蓝色落叶",
+      "树中火花",
+      "高大草叶"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Large blue crystals and glowing flowers surround the tree roots., then The floating island with the glowing blue tree hangs over purple cloud seas., then Waterfalls fall from the island edge into the cloud layer., then The hollow glowing tree releases white sparks among tall grass leaves..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00016_T5_0018",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00016_T7_0019",
+    "video_id": "00016",
+    "source_video": "00016.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 121
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 122,
+        "frame_end": 176
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 177,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "漂浮岛屿中央的蓝色发光树，主角，出现在所有镜头中"
+      }
+    ],
+    "key_objects": [
+      "蓝色发光树",
+      "漂浮岛屿",
+      "水晶石",
+      "云海",
+      "风车岛屿",
+      "发光花朵",
+      "瀑布",
+      "蓝色落叶",
+      "树中火花",
+      "高大草叶"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 2, 1, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Waterfalls fall from the island edge into the cloud layer., then Large blue crystals and glowing flowers surround the tree roots., then The floating island with the glowing blue tree hangs over purple cloud seas., then The hollow glowing tree releases white sparks among tall grass leaves..",
+      "target_phrase": "shots reordered to 3, 2, 1, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          2,
+          1,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00016_T5_0019",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00016_T7_0020",
+    "video_id": "00016",
+    "source_video": "00016.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 121
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 122,
+        "frame_end": 176
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 177,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "漂浮岛屿中央的蓝色发光树，主角，出现在所有镜头中"
+      }
+    ],
+    "key_objects": [
+      "蓝色发光树",
+      "漂浮岛屿",
+      "水晶石",
+      "云海",
+      "风车岛屿",
+      "发光花朵",
+      "瀑布",
+      "蓝色落叶",
+      "树中火花",
+      "高大草叶"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 1, 2, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The hollow glowing tree releases white sparks among tall grass leaves., then The floating island with the glowing blue tree hangs over purple cloud seas., then Large blue crystals and glowing flowers surround the tree roots., then Waterfalls fall from the island edge into the cloud layer..",
+      "target_phrase": "shots reordered to 4, 1, 2, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00016_T5_0020",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00018_T7_0021",
+    "video_id": "00018",
+    "source_video": "00018.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 173
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 174,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Yellow wind-up duck toy with orange beak and feet, protagonist, winner of the race, appears in shots 1-3"
+      },
+      {
+        "id": "T2",
+        "desc": "Blue tin toy car with expressive eyes and white accents, racing companion, appears in shots 1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "Spring-loaded clown toy with colorful outfit, dynamic background entity on toy box, appears in shots 1 and 3"
+      }
+    ],
+    "key_objects": [
+      "Building blocks",
+      "Finish flags",
+      "Toy box",
+      "Paper airplane",
+      "Colorful balls",
+      "Window",
+      "Wind-up key",
+      "Cartoon stars"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The duck and car race between colorful blocks under sunlight., then The yellow wind-up duck and blue tin car line up on the toy racetrack., then The duck wins by the finish flags as cartoon stars appear above it..",
+      "target_phrase": "shots reordered to 2, 1, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00018_T5_0021",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00018_T7_0022",
+    "video_id": "00018",
+    "source_video": "00018.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 173
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 174,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Yellow wind-up duck toy with orange beak and feet, protagonist, winner of the race, appears in shots 1-3"
+      },
+      {
+        "id": "T2",
+        "desc": "Blue tin toy car with expressive eyes and white accents, racing companion, appears in shots 1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "Spring-loaded clown toy with colorful outfit, dynamic background entity on toy box, appears in shots 1 and 3"
+      }
+    ],
+    "key_objects": [
+      "Building blocks",
+      "Finish flags",
+      "Toy box",
+      "Paper airplane",
+      "Colorful balls",
+      "Window",
+      "Wind-up key",
+      "Cartoon stars"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 1, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The duck wins by the finish flags as cartoon stars appear above it., then The yellow wind-up duck and blue tin car line up on the toy racetrack., then The duck and car race between colorful blocks under sunlight..",
+      "target_phrase": "shots reordered to 3, 1, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          1,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00018_T5_0022",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00020_T7_0023",
+    "video_id": "00020",
+    "source_video": "00020.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 132
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 133,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of approximately 20-25 museum visitors wearing various colored clothing, moving slowly throughout exhibition space, appears in shot 1"
+      },
+      {
+        "id": "B1",
+        "desc": "Individual visitor wearing brown coat and red scarf, walking past display case, appears in shot 2"
+      }
+    ],
+    "key_objects": [
+      "Marble sculpture",
+      "Round pedestal",
+      "Barrier ropes",
+      "Wooden floor",
+      "Bronze mask",
+      "Glass display case",
+      "Exhibition wall text"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: A visitor in a brown coat walks past the bronze mask inside the glass display case., then Museum visitors circle the marble sculpture under the skylight in the exhibition hall..",
+      "target_phrase": "shots reordered to 2, 1",
+      "applicable_shots": [
+        1,
+        2
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00020_T5_0023",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00021_T7_0024",
+    "video_id": "00021",
+    "source_video": "00021.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 52
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 53,
+        "frame_end": 108
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 109,
+        "frame_end": 168
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 169,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "N1",
+        "desc": "Coastline with black reef rocks, waves, and white lighthouse as the primary natural subject, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Flock of seagulls flying in distance and small white boat on horizon, dynamic background entities"
+      }
+    ],
+    "key_objects": [
+      "Reef rocks",
+      "Sea spray",
+      "Lighthouse",
+      "Seagulls",
+      "Seaweed",
+      "Tide pool",
+      "Fishing boat",
+      "Seashells",
+      "Lighthouse beam"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 3, 2, 1. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The lighthouse beam sweeps across shells, wet sand, and the evening sea., then The small fishing boat sits near the horizon beyond the rocks and water., then Orange-brown seaweed and a tide pool reflect the lighthouse., then Waves crash over black reef rocks below the white lighthouse..",
+      "target_phrase": "shots reordered to 4, 3, 2, 1",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00021_T5_0024",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00021_T7_0025",
+    "video_id": "00021",
+    "source_video": "00021.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 52
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 53,
+        "frame_end": 108
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 109,
+        "frame_end": 168
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 169,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "N1",
+        "desc": "Coastline with black reef rocks, waves, and white lighthouse as the primary natural subject, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Flock of seagulls flying in distance and small white boat on horizon, dynamic background entities"
+      }
+    ],
+    "key_objects": [
+      "Reef rocks",
+      "Sea spray",
+      "Lighthouse",
+      "Seagulls",
+      "Seaweed",
+      "Tide pool",
+      "Fishing boat",
+      "Seashells",
+      "Lighthouse beam"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Orange-brown seaweed and a tide pool reflect the lighthouse., then Waves crash over black reef rocks below the white lighthouse., then The small fishing boat sits near the horizon beyond the rocks and water., then The lighthouse beam sweeps across shells, wet sand, and the evening sea..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00021_T5_0025",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00021_T7_0026",
+    "video_id": "00021",
+    "source_video": "00021.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 52
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 53,
+        "frame_end": 108
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 109,
+        "frame_end": 168
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 169,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "N1",
+        "desc": "Coastline with black reef rocks, waves, and white lighthouse as the primary natural subject, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Flock of seagulls flying in distance and small white boat on horizon, dynamic background entities"
+      }
+    ],
+    "key_objects": [
+      "Reef rocks",
+      "Sea spray",
+      "Lighthouse",
+      "Seagulls",
+      "Seaweed",
+      "Tide pool",
+      "Fishing boat",
+      "Seashells",
+      "Lighthouse beam"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 1, 2, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The small fishing boat sits near the horizon beyond the rocks and water., then Waves crash over black reef rocks below the white lighthouse., then Orange-brown seaweed and a tide pool reflect the lighthouse., then The lighthouse beam sweeps across shells, wet sand, and the evening sea..",
+      "target_phrase": "shots reordered to 3, 1, 2, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          1,
+          2,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00021_T5_0026",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00021_T7_0027",
+    "video_id": "00021",
+    "source_video": "00021.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 52
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 53,
+        "frame_end": 108
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 109,
+        "frame_end": 168
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 169,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "N1",
+        "desc": "Coastline with black reef rocks, waves, and white lighthouse as the primary natural subject, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Flock of seagulls flying in distance and small white boat on horizon, dynamic background entities"
+      }
+    ],
+    "key_objects": [
+      "Reef rocks",
+      "Sea spray",
+      "Lighthouse",
+      "Seagulls",
+      "Seaweed",
+      "Tide pool",
+      "Fishing boat",
+      "Seashells",
+      "Lighthouse beam"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 2, 1, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The lighthouse beam sweeps across shells, wet sand, and the evening sea., then Orange-brown seaweed and a tide pool reflect the lighthouse., then Waves crash over black reef rocks below the white lighthouse., then The small fishing boat sits near the horizon beyond the rocks and water..",
+      "target_phrase": "shots reordered to 4, 2, 1, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          2,
+          1,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00021_T5_0027",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00023_T7_0028",
+    "video_id": "00023",
+    "source_video": "00023.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 53
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 54,
+        "frame_end": 80
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 81,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 117,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "穿着深蓝色紧身衣和浅粉色紧身裤的女性芭蕾舞者，主角，出现在镜头1-5"
+      },
+      {
+        "id": "B1",
+        "desc": "镜子中可见的两位穿着深蓝色紧身衣的舞者，背景群体，出现在镜头1、2、4、5"
+      }
+    ],
+    "key_objects": [
+      "排练镜",
+      "木质地板",
+      "蓝色水瓶",
+      "芭蕾舞鞋",
+      "木质把杆",
+      "窗户",
+      "紧急出口标识"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The dancer pauses near the blue water bottle at the mirror wall., then The dancer rehearses in the mirrored studio with the barre, windows, and reflected dancers., then A close-up shows the pink ballet shoes working on the marked wooden floor., then The dancer repeats the phrase while the mirror doubles the movement., then The dancer finishes the rehearsal sequence in the window light..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00023_T5_0028",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00023_T7_0029",
+    "video_id": "00023",
+    "source_video": "00023.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 53
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 54,
+        "frame_end": 80
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 81,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 117,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "穿着深蓝色紧身衣和浅粉色紧身裤的女性芭蕾舞者，主角，出现在镜头1-5"
+      },
+      {
+        "id": "B1",
+        "desc": "镜子中可见的两位穿着深蓝色紧身衣的舞者，背景群体，出现在镜头1、2、4、5"
+      }
+    ],
+    "key_objects": [
+      "排练镜",
+      "木质地板",
+      "蓝色水瓶",
+      "芭蕾舞鞋",
+      "木质把杆",
+      "窗户",
+      "紧急出口标识"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 2, 1, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: A close-up shows the pink ballet shoes working on the marked wooden floor., then The dancer pauses near the blue water bottle at the mirror wall., then The dancer rehearses in the mirrored studio with the barre, windows, and reflected dancers., then The dancer repeats the phrase while the mirror doubles the movement., then The dancer finishes the rehearsal sequence in the window light..",
+      "target_phrase": "shots reordered to 3, 2, 1, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          2,
+          1,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00023_T5_0029",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00023_T7_0030",
+    "video_id": "00023",
+    "source_video": "00023.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 53
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 54,
+        "frame_end": 80
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 81,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 117,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "穿着深蓝色紧身衣和浅粉色紧身裤的女性芭蕾舞者，主角，出现在镜头1-5"
+      },
+      {
+        "id": "B1",
+        "desc": "镜子中可见的两位穿着深蓝色紧身衣的舞者，背景群体，出现在镜头1、2、4、5"
+      }
+    ],
+    "key_objects": [
+      "排练镜",
+      "木质地板",
+      "蓝色水瓶",
+      "芭蕾舞鞋",
+      "木质把杆",
+      "窗户",
+      "紧急出口标识"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 1, 2, 3, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The dancer repeats the phrase while the mirror doubles the movement., then The dancer rehearses in the mirrored studio with the barre, windows, and reflected dancers., then The dancer pauses near the blue water bottle at the mirror wall., then A close-up shows the pink ballet shoes working on the marked wooden floor., then The dancer finishes the rehearsal sequence in the window light..",
+      "target_phrase": "shots reordered to 4, 1, 2, 3, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00023_T5_0030",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00023_T7_0031",
+    "video_id": "00023",
+    "source_video": "00023.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 53
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 54,
+        "frame_end": 80
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 81,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 117,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "穿着深蓝色紧身衣和浅粉色紧身裤的女性芭蕾舞者，主角，出现在镜头1-5"
+      },
+      {
+        "id": "B1",
+        "desc": "镜子中可见的两位穿着深蓝色紧身衣的舞者，背景群体，出现在镜头1、2、4、5"
+      }
+    ],
+    "key_objects": [
+      "排练镜",
+      "木质地板",
+      "蓝色水瓶",
+      "芭蕾舞鞋",
+      "木质把杆",
+      "窗户",
+      "紧急出口标识"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 5, 1, 2, 3, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The dancer finishes the rehearsal sequence in the window light., then The dancer rehearses in the mirrored studio with the barre, windows, and reflected dancers., then The dancer pauses near the blue water bottle at the mirror wall., then A close-up shows the pink ballet shoes working on the marked wooden floor., then The dancer repeats the phrase while the mirror doubles the movement..",
+      "target_phrase": "shots reordered to 5, 1, 2, 3, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          5,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00023_T5_0031",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00025_T7_0032",
+    "video_id": "00025",
+    "source_video": "00025.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "White egret with long neck, main subject in shot 1, standing in shallow water"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue-green and orange kingfisher with dark blue head, main subject in shot 2, perched on dead branch"
+      },
+      {
+        "id": "A3",
+        "desc": "Three brown ducks with darker patterns, main subjects in shot 3, swimming in formation"
+      },
+      {
+        "id": "B1",
+        "desc": "Possible distant human figure, background entity in shot 1, potentially on boardwalk"
+      }
+    ],
+    "key_objects": [
+      "Reeds",
+      "Shallow water flats",
+      "Wooden boardwalk",
+      "Dead branch",
+      "Foreground leafy plants",
+      "Water reflections"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The blue-green and orange kingfisher perches on a dead branch., then The white egret steps through shallow wetland water near reeds and the boardwalk., then Three brown ducks swim through water framed by foreground leafy plants..",
+      "target_phrase": "shots reordered to 2, 1, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00025_T5_0032",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00025_T7_0033",
+    "video_id": "00025",
+    "source_video": "00025.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "White egret with long neck, main subject in shot 1, standing in shallow water"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue-green and orange kingfisher with dark blue head, main subject in shot 2, perched on dead branch"
+      },
+      {
+        "id": "A3",
+        "desc": "Three brown ducks with darker patterns, main subjects in shot 3, swimming in formation"
+      },
+      {
+        "id": "B1",
+        "desc": "Possible distant human figure, background entity in shot 1, potentially on boardwalk"
+      }
+    ],
+    "key_objects": [
+      "Reeds",
+      "Shallow water flats",
+      "Wooden boardwalk",
+      "Dead branch",
+      "Foreground leafy plants",
+      "Water reflections"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 1, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Three brown ducks swim through water framed by foreground leafy plants., then The white egret steps through shallow wetland water near reeds and the boardwalk., then The blue-green and orange kingfisher perches on a dead branch..",
+      "target_phrase": "shots reordered to 3, 1, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          1,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00025_T5_0033",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00026_T7_0034",
+    "video_id": "00026",
+    "source_video": "00026.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 97,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Red clay teapot with googly eyes, main protagonist, appears in shot 1"
+      },
+      {
+        "id": "O2",
+        "desc": "Light brown wooden spoon, supporting protagonist, appears in shot 2"
+      },
+      {
+        "id": "B1",
+        "desc": "Red cherry tomato, dynamic background entity, appears in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "cutting board",
+      "flour",
+      "sugar cube",
+      "blue bowl",
+      "flour jar",
+      "tiled wall",
+      "wooden table"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The wooden spoon lifts the brown sugar cube into the glossy blue bowl., then The red clay teapot with googly eyes puffs white flour on the wooden table..",
+      "target_phrase": "shots reordered to 2, 1",
+      "applicable_shots": [
+        1,
+        2
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00026_T5_0034",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00029_T7_0035",
+    "video_id": "00029",
+    "source_video": "00029.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 98
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 99,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "蓝色细长人形外星旅行者，拖着灰色圆形行李箱，主角之一，出现在镜头1和5"
+      },
+      {
+        "id": "C2",
+        "desc": "绿色三眼外星角色，有三只眼睛和微笑表情，出现在镜头2"
+      },
+      {
+        "id": "R1",
+        "desc": "灰色带橙色细节的维修机器人，手持焊接喷枪，出现在镜头3"
+      },
+      {
+        "id": "R2",
+        "desc": "白色圆形清洁机器人，带蓝色眼睛，安装在墙上，出现在镜头2"
+      },
+      {
+        "id": "R3",
+        "desc": "浅蓝色机器人手臂，带蓝色眼睛，用于操作登机屏幕，出现在镜头5"
+      },
+      {
+        "id": "G1",
+        "desc": "多种颜色和形状的外星旅客群体，坐在彩色座椅上，出现在镜头1和4"
+      },
+      {
+        "id": "B1",
+        "desc": "绿色高个外星背景角色，站在登机口旁，出现在镜头5"
+      },
+      {
+        "id": "B2",
+        "desc": "紫色锥形头小外星背景角色，站在B1旁边，出现在镜头5"
+      }
+    ],
+    "key_objects": [
+      "圆形宇宙飞船",
+      "圆形行李箱",
+      "行李传送带",
+      "登机屏幕",
+      "发光地板瓷砖",
+      "太空窗户",
+      "棕色背包",
+      "星星贴纸",
+      "焊接喷枪",
+      "彩色座椅",
+      "小型屏幕",
+      "登机口门框",
+      "发光跑道",
+      "天花板灯光",
+      "蓝色排气火焰",
+      "焊接火花"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 6, 5, 4, 3, 2, 1. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The round spacecraft lifts from the glowing runway with blue exhaust flames., then A robot arm taps the boarding screen while alien travelers wait near the gate., then Multicolored alien travelers sit in colorful seats under the space windows., then The maintenance robot welds the underside of the round spacecraft., then The green three-eyed alien opens a backpack at the luggage belt as star stickers fly out., then The blue alien traveler rolls the round suitcase through the spaceport under the boarding screen..",
+      "target_phrase": "shots reordered to 6, 5, 4, 3, 2, 1",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00029_T5_0035",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00027_T7_0036",
+    "video_id": "00027",
+    "source_video": "00027.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 71
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 72,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Female bicycle mechanic wearing gray jacket with 'PELOTON' logo and blue jeans, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Cyclist in red clothing riding past outside workshop window, dynamic background entity, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "Black road bike",
+      "Blue repair stand",
+      "Silver chain",
+      "Rear derailleur",
+      "Hanging bicycle wheels",
+      "Large workshop windows",
+      "Organized tool wall",
+      "Chain lube bottle",
+      "Cassette cogs",
+      "Torque wrench"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Chain lube is applied to the silver chain and cassette cogs., then The bicycle mechanic checks the black road bike on the blue repair stand as the cyclist passes outside., then The torque wrench tightens the rear derailleur bolt., then The mechanic pedals the bike to test the chain shift while the red cyclist passes again..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00027_T5_0036",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00027_T7_0037",
+    "video_id": "00027",
+    "source_video": "00027.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 71
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 72,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Female bicycle mechanic wearing gray jacket with 'PELOTON' logo and blue jeans, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Cyclist in red clothing riding past outside workshop window, dynamic background entity, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "Black road bike",
+      "Blue repair stand",
+      "Silver chain",
+      "Rear derailleur",
+      "Hanging bicycle wheels",
+      "Large workshop windows",
+      "Organized tool wall",
+      "Chain lube bottle",
+      "Cassette cogs",
+      "Torque wrench"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 2, 1, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The torque wrench tightens the rear derailleur bolt., then Chain lube is applied to the silver chain and cassette cogs., then The bicycle mechanic checks the black road bike on the blue repair stand as the cyclist passes outside., then The mechanic pedals the bike to test the chain shift while the red cyclist passes again..",
+      "target_phrase": "shots reordered to 3, 2, 1, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          2,
+          1,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00027_T5_0037",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00027_T7_0038",
+    "video_id": "00027",
+    "source_video": "00027.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 71
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 72,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Female bicycle mechanic wearing gray jacket with 'PELOTON' logo and blue jeans, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Cyclist in red clothing riding past outside workshop window, dynamic background entity, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "Black road bike",
+      "Blue repair stand",
+      "Silver chain",
+      "Rear derailleur",
+      "Hanging bicycle wheels",
+      "Large workshop windows",
+      "Organized tool wall",
+      "Chain lube bottle",
+      "Cassette cogs",
+      "Torque wrench"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 1, 2, 3. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The mechanic pedals the bike to test the chain shift while the red cyclist passes again., then The bicycle mechanic checks the black road bike on the blue repair stand as the cyclist passes outside., then Chain lube is applied to the silver chain and cassette cogs., then The torque wrench tightens the rear derailleur bolt..",
+      "target_phrase": "shots reordered to 4, 1, 2, 3",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00027_T5_0038",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00028_T7_0039",
+    "video_id": "00028",
+    "source_video": "00028.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 103
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 104,
+        "frame_end": 144
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 145,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short-haired gardener in light blue shirt and navy blue pants, main protagonist, appears in shots 1, 3, 4, 5"
+      },
+      {
+        "id": "R1",
+        "desc": "Small white and silver gardening robot with extendable arm and screen, main protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Black delivery drone flying in background sky, dynamic background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "屋顶菜箱",
+      "银色园艺机器人",
+      "喷灌头",
+      "番茄藤",
+      "城市天际线"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The robot scans the tomato leaves with its extendable arm., then The gardener and small white gardening robot work among rooftop tomato planters while the drone passes., then The gardener adjusts the spray while the robot backs away from the water mist., then The robot moves along the planter grid as the gardener supports the bamboo stakes., then The gardener places harvested tomatoes into the wicker basket as the drone crosses the sky..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00028_T5_0039",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00028_T7_0040",
+    "video_id": "00028",
+    "source_video": "00028.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 103
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 104,
+        "frame_end": 144
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 145,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short-haired gardener in light blue shirt and navy blue pants, main protagonist, appears in shots 1, 3, 4, 5"
+      },
+      {
+        "id": "R1",
+        "desc": "Small white and silver gardening robot with extendable arm and screen, main protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Black delivery drone flying in background sky, dynamic background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "屋顶菜箱",
+      "银色园艺机器人",
+      "喷灌头",
+      "番茄藤",
+      "城市天际线"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 1, 2, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The gardener adjusts the spray while the robot backs away from the water mist., then The gardener and small white gardening robot work among rooftop tomato planters while the drone passes., then The robot scans the tomato leaves with its extendable arm., then The robot moves along the planter grid as the gardener supports the bamboo stakes., then The gardener places harvested tomatoes into the wicker basket as the drone crosses the sky..",
+      "target_phrase": "shots reordered to 3, 1, 2, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00028_T5_0040",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00028_T7_0041",
+    "video_id": "00028",
+    "source_video": "00028.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 103
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 104,
+        "frame_end": 144
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 145,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short-haired gardener in light blue shirt and navy blue pants, main protagonist, appears in shots 1, 3, 4, 5"
+      },
+      {
+        "id": "R1",
+        "desc": "Small white and silver gardening robot with extendable arm and screen, main protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Black delivery drone flying in background sky, dynamic background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "屋顶菜箱",
+      "银色园艺机器人",
+      "喷灌头",
+      "番茄藤",
+      "城市天际线"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 2, 1, 3, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The robot moves along the planter grid as the gardener supports the bamboo stakes., then The robot scans the tomato leaves with its extendable arm., then The gardener and small white gardening robot work among rooftop tomato planters while the drone passes., then The gardener adjusts the spray while the robot backs away from the water mist., then The gardener places harvested tomatoes into the wicker basket as the drone crosses the sky..",
+      "target_phrase": "shots reordered to 4, 2, 1, 3, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          2,
+          1,
+          3,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00028_T5_0041",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00028_T7_0042",
+    "video_id": "00028",
+    "source_video": "00028.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 103
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 104,
+        "frame_end": 144
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 145,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short-haired gardener in light blue shirt and navy blue pants, main protagonist, appears in shots 1, 3, 4, 5"
+      },
+      {
+        "id": "R1",
+        "desc": "Small white and silver gardening robot with extendable arm and screen, main protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Black delivery drone flying in background sky, dynamic background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "屋顶菜箱",
+      "银色园艺机器人",
+      "喷灌头",
+      "番茄藤",
+      "城市天际线"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 5, 1, 2, 3, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The gardener places harvested tomatoes into the wicker basket as the drone crosses the sky., then The gardener and small white gardening robot work among rooftop tomato planters while the drone passes., then The robot scans the tomato leaves with its extendable arm., then The gardener adjusts the spray while the robot backs away from the water mist., then The robot moves along the planter grid as the gardener supports the bamboo stakes..",
+      "target_phrase": "shots reordered to 5, 1, 2, 3, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          5,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00028_T5_0042",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00029_T7_0043",
+    "video_id": "00029",
+    "source_video": "00029.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 98
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 99,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "蓝色细长人形外星旅行者，拖着灰色圆形行李箱，主角之一，出现在镜头1和5"
+      },
+      {
+        "id": "C2",
+        "desc": "绿色三眼外星角色，有三只眼睛和微笑表情，出现在镜头2"
+      },
+      {
+        "id": "R1",
+        "desc": "灰色带橙色细节的维修机器人，手持焊接喷枪，出现在镜头3"
+      },
+      {
+        "id": "R2",
+        "desc": "白色圆形清洁机器人，带蓝色眼睛，安装在墙上，出现在镜头2"
+      },
+      {
+        "id": "R3",
+        "desc": "浅蓝色机器人手臂，带蓝色眼睛，用于操作登机屏幕，出现在镜头5"
+      },
+      {
+        "id": "G1",
+        "desc": "多种颜色和形状的外星旅客群体，坐在彩色座椅上，出现在镜头1和4"
+      },
+      {
+        "id": "B1",
+        "desc": "绿色高个外星背景角色，站在登机口旁，出现在镜头5"
+      },
+      {
+        "id": "B2",
+        "desc": "紫色锥形头小外星背景角色，站在B1旁边，出现在镜头5"
+      }
+    ],
+    "key_objects": [
+      "圆形宇宙飞船",
+      "圆形行李箱",
+      "行李传送带",
+      "登机屏幕",
+      "发光地板瓷砖",
+      "太空窗户",
+      "棕色背包",
+      "星星贴纸",
+      "焊接喷枪",
+      "彩色座椅",
+      "小型屏幕",
+      "登机口门框",
+      "发光跑道",
+      "天花板灯光",
+      "蓝色排气火焰",
+      "焊接火花"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 2, 1, 3, 4, 5, 6. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The green three-eyed alien opens a backpack at the luggage belt as star stickers fly out., then The blue alien traveler rolls the round suitcase through the spaceport under the boarding screen., then The maintenance robot welds the underside of the round spacecraft., then Multicolored alien travelers sit in colorful seats under the space windows., then A robot arm taps the boarding screen while alien travelers wait near the gate., then The round spacecraft lifts from the glowing runway with blue exhaust flames..",
+      "target_phrase": "shots reordered to 2, 1, 3, 4, 5, 6",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          2,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00029_T5_0043",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00029_T7_0044",
+    "video_id": "00029",
+    "source_video": "00029.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 98
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 99,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "蓝色细长人形外星旅行者，拖着灰色圆形行李箱，主角之一，出现在镜头1和5"
+      },
+      {
+        "id": "C2",
+        "desc": "绿色三眼外星角色，有三只眼睛和微笑表情，出现在镜头2"
+      },
+      {
+        "id": "R1",
+        "desc": "灰色带橙色细节的维修机器人，手持焊接喷枪，出现在镜头3"
+      },
+      {
+        "id": "R2",
+        "desc": "白色圆形清洁机器人，带蓝色眼睛，安装在墙上，出现在镜头2"
+      },
+      {
+        "id": "R3",
+        "desc": "浅蓝色机器人手臂，带蓝色眼睛，用于操作登机屏幕，出现在镜头5"
+      },
+      {
+        "id": "G1",
+        "desc": "多种颜色和形状的外星旅客群体，坐在彩色座椅上，出现在镜头1和4"
+      },
+      {
+        "id": "B1",
+        "desc": "绿色高个外星背景角色，站在登机口旁，出现在镜头5"
+      },
+      {
+        "id": "B2",
+        "desc": "紫色锥形头小外星背景角色，站在B1旁边，出现在镜头5"
+      }
+    ],
+    "key_objects": [
+      "圆形宇宙飞船",
+      "圆形行李箱",
+      "行李传送带",
+      "登机屏幕",
+      "发光地板瓷砖",
+      "太空窗户",
+      "棕色背包",
+      "星星贴纸",
+      "焊接喷枪",
+      "彩色座椅",
+      "小型屏幕",
+      "登机口门框",
+      "发光跑道",
+      "天花板灯光",
+      "蓝色排气火焰",
+      "焊接火花"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 3, 2, 1, 4, 5, 6. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The maintenance robot welds the underside of the round spacecraft., then The green three-eyed alien opens a backpack at the luggage belt as star stickers fly out., then The blue alien traveler rolls the round suitcase through the spaceport under the boarding screen., then Multicolored alien travelers sit in colorful seats under the space windows., then A robot arm taps the boarding screen while alien travelers wait near the gate., then The round spacecraft lifts from the glowing runway with blue exhaust flames..",
+      "target_phrase": "shots reordered to 3, 2, 1, 4, 5, 6",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          3,
+          2,
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00029_T5_0044",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00029_T7_0045",
+    "video_id": "00029",
+    "source_video": "00029.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 98
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 99,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "蓝色细长人形外星旅行者，拖着灰色圆形行李箱，主角之一，出现在镜头1和5"
+      },
+      {
+        "id": "C2",
+        "desc": "绿色三眼外星角色，有三只眼睛和微笑表情，出现在镜头2"
+      },
+      {
+        "id": "R1",
+        "desc": "灰色带橙色细节的维修机器人，手持焊接喷枪，出现在镜头3"
+      },
+      {
+        "id": "R2",
+        "desc": "白色圆形清洁机器人，带蓝色眼睛，安装在墙上，出现在镜头2"
+      },
+      {
+        "id": "R3",
+        "desc": "浅蓝色机器人手臂，带蓝色眼睛，用于操作登机屏幕，出现在镜头5"
+      },
+      {
+        "id": "G1",
+        "desc": "多种颜色和形状的外星旅客群体，坐在彩色座椅上，出现在镜头1和4"
+      },
+      {
+        "id": "B1",
+        "desc": "绿色高个外星背景角色，站在登机口旁，出现在镜头5"
+      },
+      {
+        "id": "B2",
+        "desc": "紫色锥形头小外星背景角色，站在B1旁边，出现在镜头5"
+      }
+    ],
+    "key_objects": [
+      "圆形宇宙飞船",
+      "圆形行李箱",
+      "行李传送带",
+      "登机屏幕",
+      "发光地板瓷砖",
+      "太空窗户",
+      "棕色背包",
+      "星星贴纸",
+      "焊接喷枪",
+      "彩色座椅",
+      "小型屏幕",
+      "登机口门框",
+      "发光跑道",
+      "天花板灯光",
+      "蓝色排气火焰",
+      "焊接火花"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 4, 1, 2, 3, 5, 6. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Multicolored alien travelers sit in colorful seats under the space windows., then The blue alien traveler rolls the round suitcase through the spaceport under the boarding screen., then The green three-eyed alien opens a backpack at the luggage belt as star stickers fly out., then The maintenance robot welds the underside of the round spacecraft., then A robot arm taps the boarding screen while alien travelers wait near the gate., then The round spacecraft lifts from the glowing runway with blue exhaust flames..",
+      "target_phrase": "shots reordered to 4, 1, 2, 3, 5, 6",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          4,
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00029_T5_0045",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00029_T7_0046",
+    "video_id": "00029",
+    "source_video": "00029.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 98
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 99,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "蓝色细长人形外星旅行者，拖着灰色圆形行李箱，主角之一，出现在镜头1和5"
+      },
+      {
+        "id": "C2",
+        "desc": "绿色三眼外星角色，有三只眼睛和微笑表情，出现在镜头2"
+      },
+      {
+        "id": "R1",
+        "desc": "灰色带橙色细节的维修机器人，手持焊接喷枪，出现在镜头3"
+      },
+      {
+        "id": "R2",
+        "desc": "白色圆形清洁机器人，带蓝色眼睛，安装在墙上，出现在镜头2"
+      },
+      {
+        "id": "R3",
+        "desc": "浅蓝色机器人手臂，带蓝色眼睛，用于操作登机屏幕，出现在镜头5"
+      },
+      {
+        "id": "G1",
+        "desc": "多种颜色和形状的外星旅客群体，坐在彩色座椅上，出现在镜头1和4"
+      },
+      {
+        "id": "B1",
+        "desc": "绿色高个外星背景角色，站在登机口旁，出现在镜头5"
+      },
+      {
+        "id": "B2",
+        "desc": "紫色锥形头小外星背景角色，站在B1旁边，出现在镜头5"
+      }
+    ],
+    "key_objects": [
+      "圆形宇宙飞船",
+      "圆形行李箱",
+      "行李传送带",
+      "登机屏幕",
+      "发光地板瓷砖",
+      "太空窗户",
+      "棕色背包",
+      "星星贴纸",
+      "焊接喷枪",
+      "彩色座椅",
+      "小型屏幕",
+      "登机口门框",
+      "发光跑道",
+      "天花板灯光",
+      "蓝色排气火焰",
+      "焊接火花"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 5, 1, 2, 3, 4, 6. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: A robot arm taps the boarding screen while alien travelers wait near the gate., then The blue alien traveler rolls the round suitcase through the spaceport under the boarding screen., then The green three-eyed alien opens a backpack at the luggage belt as star stickers fly out., then The maintenance robot welds the underside of the round spacecraft., then Multicolored alien travelers sit in colorful seats under the space windows., then The round spacecraft lifts from the glowing runway with blue exhaust flames..",
+      "target_phrase": "shots reordered to 5, 1, 2, 3, 4, 6",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          5,
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00029_T5_0046",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00029_T7_0047",
+    "video_id": "00029",
+    "source_video": "00029.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 98
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 99,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "蓝色细长人形外星旅行者，拖着灰色圆形行李箱，主角之一，出现在镜头1和5"
+      },
+      {
+        "id": "C2",
+        "desc": "绿色三眼外星角色，有三只眼睛和微笑表情，出现在镜头2"
+      },
+      {
+        "id": "R1",
+        "desc": "灰色带橙色细节的维修机器人，手持焊接喷枪，出现在镜头3"
+      },
+      {
+        "id": "R2",
+        "desc": "白色圆形清洁机器人，带蓝色眼睛，安装在墙上，出现在镜头2"
+      },
+      {
+        "id": "R3",
+        "desc": "浅蓝色机器人手臂，带蓝色眼睛，用于操作登机屏幕，出现在镜头5"
+      },
+      {
+        "id": "G1",
+        "desc": "多种颜色和形状的外星旅客群体，坐在彩色座椅上，出现在镜头1和4"
+      },
+      {
+        "id": "B1",
+        "desc": "绿色高个外星背景角色，站在登机口旁，出现在镜头5"
+      },
+      {
+        "id": "B2",
+        "desc": "紫色锥形头小外星背景角色，站在B1旁边，出现在镜头5"
+      }
+    ],
+    "key_objects": [
+      "圆形宇宙飞船",
+      "圆形行李箱",
+      "行李传送带",
+      "登机屏幕",
+      "发光地板瓷砖",
+      "太空窗户",
+      "棕色背包",
+      "星星贴纸",
+      "焊接喷枪",
+      "彩色座椅",
+      "小型屏幕",
+      "登机口门框",
+      "发光跑道",
+      "天花板灯光",
+      "蓝色排气火焰",
+      "焊接火花"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 6, 1, 2, 3, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The round spacecraft lifts from the glowing runway with blue exhaust flames., then The blue alien traveler rolls the round suitcase through the spaceport under the boarding screen., then The green three-eyed alien opens a backpack at the luggage belt as star stickers fly out., then The maintenance robot welds the underside of the round spacecraft., then Multicolored alien travelers sit in colorful seats under the space windows., then A robot arm taps the boarding screen while alien travelers wait near the gate..",
+      "target_phrase": "shots reordered to 6, 1, 2, 3, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          6,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00029_T5_0047",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00002_T7_0048",
+    "video_id": "00002",
+    "source_video": "00002.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 38
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 39,
+        "frame_end": 131
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 132,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Red toy train with round white headlights, the protagonist, pulling green and purple carriages, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small green wind-up robot with yellow eyes, background character, appears in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "Train tracks",
+      "Building-block station",
+      "Blue arch bridge",
+      "Colorful block buildings",
+      "Plastic trees",
+      "Mini street lamps",
+      "Green train carriage",
+      "Purple train carriage",
+      "Paper airplane",
+      "Central plaza with fountain",
+      "Second building-block station",
+      "Wooden floor"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The red toy train starts from the striped block station on the wooden floor., then The train circles the plaza with lamps and stops at the second station., then The train crosses the blue arch bridge while the green wind-up robot passes behind it..",
+      "target_phrase": "shots reordered to 1, 3, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00002_T5_0048",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00004_T7_0049",
+    "video_id": "00004",
+    "source_video": "00004.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 137,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "Sunflower seedling that shows significant growth across shots, from emerging cotyledons to four large leaves with central bud, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small black bee that flies around the sunflower seedling, dynamic background entity, appears in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Gardener's shadow with hat visible through greenhouse glass, static background entity, appears in shot 2"
+      }
+    ],
+    "key_objects": [
+      "向日葵幼苗",
+      "陶土花盆",
+      "喷壶",
+      "温室玻璃",
+      "湿润泥土"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The sunflower seedling emerges from dark moist soil with water droplets glistening., then The overhead pot view shows four green leaves and a central bud as sunlight moves across them., then The seedling is misted in its terracotta pot while a bee circles nearby..",
+      "target_phrase": "shots reordered to 1, 3, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00004_T5_0049",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00006_T7_0050",
+    "video_id": "00006",
+    "source_video": "00006.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Brown squirrel with bushy tail wearing blue scarf, main character, holds acorn basket, appears in shots 1 and 4"
+      },
+      {
+        "id": "A2",
+        "desc": "Chubby gray raccoon with black facial markings and ringed tail, main character, appears in shots 2 and 4"
+      },
+      {
+        "id": "A3",
+        "desc": "Brown fawn with white spots and large ears, main character, appears in shots 3 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Small yellow bird and green frog, dynamic background entities, appear in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "acorn basket",
+      "tree hollow",
+      "acorn",
+      "mushrooms",
+      "tree roots",
+      "red berries",
+      "stream stones",
+      "stream water",
+      "white wildflower",
+      "grass blades",
+      "butterfly",
+      "autumn leaves",
+      "forest rocks"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The squirrel catches an acorn near the tree hollow and basket., then The spotted fawn lowers its head to smell the white wildflower., then The gray raccoon washes red berries in the blue stream., then The forest animals gather around the flower and wave together..",
+      "target_phrase": "shots reordered to 1, 3, 2, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00006_T5_0050",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00009_T7_0051",
+    "video_id": "00009",
+    "source_video": "00009.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 84
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 85,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "戴棕色贝雷帽、穿蓝绿色夹克的中年男性街头画家，主角，出现在镜头1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "远处模糊的行人群体，穿着各色服装，背景动态实体，出现在镜头1和3"
+      },
+      {
+        "id": "A1",
+        "desc": "灰黑色鸽子群体，在画家附近地面活动，出现在镜头1和2"
+      }
+    ],
+    "key_objects": [
+      "画架",
+      "画板",
+      "调色板",
+      "画笔",
+      "折叠椅",
+      "喷泉",
+      "路灯",
+      "鹅卵石地面",
+      "带柱廊的古典建筑",
+      "橙红色建筑立面",
+      "溶剂罐"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The street painter works at the easel in the plaza with pigeons and distant pedestrians., then The painter presents the finished plaza painting against the classical building backdrop., then The painter adds watercolor detail near the fountain while pigeons move on the cobblestones..",
+      "target_phrase": "shots reordered to 1, 3, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00009_T5_0051",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00012_T7_0052",
+    "video_id": "00012",
+    "source_video": "00012.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 50
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 51,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 97,
+        "frame_end": 133
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 134,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of nighttime commuters with dark umbrellas, main group subject, appearing in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Food-delivery scooter rider in bright yellow jacket, dynamic background entity, appearing in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Bus passengers boarding and exiting, background entities, appearing in shot 2"
+      },
+      {
+        "id": "B3",
+        "desc": "Pedestrians with colorful umbrellas crossing intersection, background entities, appearing in shot 4"
+      }
+    ],
+    "key_objects": [
+      "地铁入口",
+      "公交车",
+      "出租车灯牌",
+      "斑马线",
+      "霓虹广告牌"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Night commuters with umbrellas move through the wet neon transit entrance., then Rain falls across taxis, umbrellas, and glowing billboards in the intersection., then A yellow-jacket delivery scooter passes the bus stop as passengers move around the bus., then Pedestrians with colorful umbrellas cross the reflective night street..",
+      "target_phrase": "shots reordered to 1, 3, 2, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00012_T5_0052",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00014_T7_0053",
+    "video_id": "00014",
+    "source_video": "00014.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Golden-red koi fish with orange and yellow scale patterns, protagonist, appears in all shots"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue dragonfly with transparent wings, secondary animal, appears in shot 2"
+      },
+      {
+        "id": "B1",
+        "desc": "Tiny figure possibly representing a little girl on stone bridge, background entity, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Lotus leaves",
+      "Cherry blossom petals",
+      "Stone bridge",
+      "Bamboo water spout",
+      "Stone lantern",
+      "Moss-covered rocks",
+      "Water ripples",
+      "Lotus stems"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The golden-red koi swims under lotus leaves near the stone bridge and lantern., then The koi circles under petals, lotus stems, and mossy rocks in the overhead view., then The blue dragonfly hovers by the bamboo water spout as ripples spread across the pond..",
+      "target_phrase": "shots reordered to 1, 3, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00014_T5_0053",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00016_T7_0054",
+    "video_id": "00016",
+    "source_video": "00016.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 121
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 122,
+        "frame_end": 176
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 177,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "漂浮岛屿中央的蓝色发光树，主角，出现在所有镜头中"
+      }
+    ],
+    "key_objects": [
+      "蓝色发光树",
+      "漂浮岛屿",
+      "水晶石",
+      "云海",
+      "风车岛屿",
+      "发光花朵",
+      "瀑布",
+      "蓝色落叶",
+      "树中火花",
+      "高大草叶"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The floating island with the glowing blue tree hangs over purple cloud seas., then Waterfalls fall from the island edge into the cloud layer., then Large blue crystals and glowing flowers surround the tree roots., then The hollow glowing tree releases white sparks among tall grass leaves..",
+      "target_phrase": "shots reordered to 1, 3, 2, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00016_T5_0054",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00018_T7_0055",
+    "video_id": "00018",
+    "source_video": "00018.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 173
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 174,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Yellow wind-up duck toy with orange beak and feet, protagonist, winner of the race, appears in shots 1-3"
+      },
+      {
+        "id": "T2",
+        "desc": "Blue tin toy car with expressive eyes and white accents, racing companion, appears in shots 1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "Spring-loaded clown toy with colorful outfit, dynamic background entity on toy box, appears in shots 1 and 3"
+      }
+    ],
+    "key_objects": [
+      "Building blocks",
+      "Finish flags",
+      "Toy box",
+      "Paper airplane",
+      "Colorful balls",
+      "Window",
+      "Wind-up key",
+      "Cartoon stars"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The yellow wind-up duck and blue tin car line up on the toy racetrack., then The duck wins by the finish flags as cartoon stars appear above it., then The duck and car race between colorful blocks under sunlight..",
+      "target_phrase": "shots reordered to 1, 3, 2",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00018_T5_0055",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00021_T7_0056",
+    "video_id": "00021",
+    "source_video": "00021.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 52
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 53,
+        "frame_end": 108
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 109,
+        "frame_end": 168
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 169,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "N1",
+        "desc": "Coastline with black reef rocks, waves, and white lighthouse as the primary natural subject, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Flock of seagulls flying in distance and small white boat on horizon, dynamic background entities"
+      }
+    ],
+    "key_objects": [
+      "Reef rocks",
+      "Sea spray",
+      "Lighthouse",
+      "Seagulls",
+      "Seaweed",
+      "Tide pool",
+      "Fishing boat",
+      "Seashells",
+      "Lighthouse beam"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: Waves crash over black reef rocks below the white lighthouse., then The small fishing boat sits near the horizon beyond the rocks and water., then Orange-brown seaweed and a tide pool reflect the lighthouse., then The lighthouse beam sweeps across shells, wet sand, and the evening sea..",
+      "target_phrase": "shots reordered to 1, 3, 2, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00021_T5_0056",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00023_T7_0057",
+    "video_id": "00023",
+    "source_video": "00023.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 53
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 54,
+        "frame_end": 80
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 81,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 117,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "穿着深蓝色紧身衣和浅粉色紧身裤的女性芭蕾舞者，主角，出现在镜头1-5"
+      },
+      {
+        "id": "B1",
+        "desc": "镜子中可见的两位穿着深蓝色紧身衣的舞者，背景群体，出现在镜头1、2、4、5"
+      }
+    ],
+    "key_objects": [
+      "排练镜",
+      "木质地板",
+      "蓝色水瓶",
+      "芭蕾舞鞋",
+      "木质把杆",
+      "窗户",
+      "紧急出口标识"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The dancer rehearses in the mirrored studio with the barre, windows, and reflected dancers., then A close-up shows the pink ballet shoes working on the marked wooden floor., then The dancer pauses near the blue water bottle at the mirror wall., then The dancer repeats the phrase while the mirror doubles the movement., then The dancer finishes the rehearsal sequence in the window light..",
+      "target_phrase": "shots reordered to 1, 3, 2, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00023_T5_0057",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00027_T7_0058",
+    "video_id": "00027",
+    "source_video": "00027.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 71
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 72,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Female bicycle mechanic wearing gray jacket with 'PELOTON' logo and blue jeans, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Cyclist in red clothing riding past outside workshop window, dynamic background entity, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "Black road bike",
+      "Blue repair stand",
+      "Silver chain",
+      "Rear derailleur",
+      "Hanging bicycle wheels",
+      "Large workshop windows",
+      "Organized tool wall",
+      "Chain lube bottle",
+      "Cassette cogs",
+      "Torque wrench"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2, 4. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The bicycle mechanic checks the black road bike on the blue repair stand as the cyclist passes outside., then The torque wrench tightens the rear derailleur bolt., then Chain lube is applied to the silver chain and cassette cogs., then The mechanic pedals the bike to test the chain shift while the red cyclist passes again..",
+      "target_phrase": "shots reordered to 1, 3, 2, 4",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2,
+          4
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00027_T5_0058",
+    "original_task_id": "T5"
+  },
+  {
+    "sample_id": "00028_T7_0059",
+    "video_id": "00028",
+    "source_video": "00028.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 103
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 104,
+        "frame_end": 144
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 145,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short-haired gardener in light blue shirt and navy blue pants, main protagonist, appears in shots 1, 3, 4, 5"
+      },
+      {
+        "id": "R1",
+        "desc": "Small white and silver gardening robot with extendable arm and screen, main protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Black delivery drone flying in background sky, dynamic background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "屋顶菜箱",
+      "银色园艺机器人",
+      "喷灌头",
+      "番茄藤",
+      "城市天际线"
+    ],
+    "edit": {
+      "task_id": "T7",
+      "instruction": "Reorder the scene to shot order 1, 3, 2, 4, 5. Keep the content of each shot unchanged; only change the order of the shots. The edited video should play as: The gardener and small white gardening robot work among rooftop tomato planters while the drone passes., then The gardener adjusts the spray while the robot backs away from the water mist., then The robot scans the tomato leaves with its extendable arm., then The robot moves along the planter grid as the gardener supports the bamboo stakes., then The gardener places harvested tomatoes into the wicker basket as the drone crosses the sky..",
+      "target_phrase": "shots reordered to 1, 3, 2, 4, 5",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "op": "reorder",
+        "new_order": [
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "shot_reorder",
+        "edit_type": "shot_reorder",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Shot-order edits are temporal/structural rather than spatial local edits."
+      }
+    },
+    "original_sample_id": "00028_T5_0059",
+    "original_task_id": "T5"
+  }
+]

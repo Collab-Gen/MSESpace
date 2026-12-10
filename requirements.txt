@@ -1,0 +1,5 @@
+# Install a CUDA-compatible PyTorch/torchvision pair first (see README).
+-e .[eval]
+-c requirements-constraints.txt
+sam3 @ https://codeload.github.com/facebookresearch/sam3/zip/0570b3a5be9c4e694f23d85232fb55f4a6f1f7fc
+omnishotcut @ https://codeload.github.com/UVA-Computer-Vision-Lab/OmniShotCut/zip/3331cd3163f7f17cd6d7c8fc12ffde22894ace01

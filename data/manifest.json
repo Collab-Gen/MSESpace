@@ -1,0 +1,313 @@
+{
+  "dataset": "MSESpace-generated-v1",
+  "video_count": 30,
+  "prompt_count": 560,
+  "task_numbering": "paper",
+  "original_to_public_task_ids": {
+    "T1": "T1",
+    "T2": "T2",
+    "T3": "T4",
+    "T4": "T3",
+    "T5": "T7",
+    "T6": "T8",
+    "T7": "T5",
+    "T8": "T6",
+    "T9": "T9"
+  },
+  "files": {
+    "videos/00000.mp4": {
+      "bytes": 2710146,
+      "sha256": "9c436ca82141ae00b2801c25d1f5c1236ab9ca763732f6d7a07b8caaefe80cf3",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00001.mp4": {
+      "bytes": 8050273,
+      "sha256": "1d65132acbe1b297912a758a6d74d4df24c9543b79f90a65586ea7bb2004607e",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1920,
+      "height": 1080
+    },
+    "videos/00002.mp4": {
+      "bytes": 3116160,
+      "sha256": "cf6f176affc064bf22253638825f30efbe254d38c8bd6226f1202aa8c770dfad",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00003.mp4": {
+      "bytes": 3512846,
+      "sha256": "d8b8115445f021dd2a9c28bce0c0b4b07d2a6f359dc764d1053bb13211facf37",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00004.mp4": {
+      "bytes": 2778471,
+      "sha256": "5c8ba91a238f9757b209d1fa1278493a4ad187864d1c3cb951f081df3ee96d46",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00005.mp4": {
+      "bytes": 5501760,
+      "sha256": "21e38fd3387652a089af5b58f1f5712bc5a4caddbf704be712397a22147e14ac",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1920,
+      "height": 1080
+    },
+    "videos/00006.mp4": {
+      "bytes": 2623389,
+      "sha256": "b0259d09358ead6688d2a583bea71863bf8b77241a7c66bb0d70b4964cdb84fe",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00007.mp4": {
+      "bytes": 3375722,
+      "sha256": "333bed2c21ade3acc364815076f67e1e48a3330152036b2c640e7930ef6b30ad",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00008.mp4": {
+      "bytes": 5599440,
+      "sha256": "88ced290ad04a0f8bd17958c729abe1c1cdcd0100f73a39969e45d7bd2f39ca5",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1920,
+      "height": 1080
+    },
+    "videos/00009.mp4": {
+      "bytes": 2744313,
+      "sha256": "ed04e137970bff6c5b039ef2c7254f54f784ec312a776b41a60393985d109514",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00010.mp4": {
+      "bytes": 2994630,
+      "sha256": "a0edcc1328bac360c61e46701643a6dc30069c5f66dd217fca7bd3984309c264",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00011.mp4": {
+      "bytes": 3911753,
+      "sha256": "a9fd64016565fc12db91e6ce8f8318b60700fa93bc7dc8f9b9c9bcbff89b9e5d",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00012.mp4": {
+      "bytes": 6586808,
+      "sha256": "9ec3f41f4973f219e6e70449e671a39fc1479c141ba51dda4cc7328b442377b6",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00013.mp4": {
+      "bytes": 2619605,
+      "sha256": "0544cd0499bd0e0e9ee9164213551c174657f02c380ee318442515f8cbb1e05b",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00014.mp4": {
+      "bytes": 2774282,
+      "sha256": "132c09944adbaa0cda34d1acb5a8b94b4726bb374de3a75b204e02d1a82e2b29",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00015.mp4": {
+      "bytes": 3277151,
+      "sha256": "b0ce9af6496bb5b293738f12c4db26610807a5871ec7c22e3d2fd8bad5e57775",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00016.mp4": {
+      "bytes": 4576611,
+      "sha256": "a26946b3f683e4d0b3ef41b416fad5af2b2f60e53b72db1af8dcf71b4ebfa649",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00017.mp4": {
+      "bytes": 3316847,
+      "sha256": "0ea5d731228f48c5cb29ea218403416c6fd852e5e57caea3b9474b418a3f66c9",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00018.mp4": {
+      "bytes": 7462738,
+      "sha256": "d54960435223e77e54325b670d2f134abeee97d8fb8d1135713f0689ecf025fa",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1920,
+      "height": 1080
+    },
+    "videos/00019.mp4": {
+      "bytes": 5866364,
+      "sha256": "af1183443b54db3e45241ca0e37cacf0416598b5478af6ab56029ad045779323",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00020.mp4": {
+      "bytes": 2914365,
+      "sha256": "cd6aab1522659ac8c6c681f89d48b09a33c9848fe96650af952631741f567f25",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00021.mp4": {
+      "bytes": 4545659,
+      "sha256": "4d84b6ff7fa8ab9e1ae79b4631666a41f7d8c286a96534c791192cbcc3357a9b",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00022.mp4": {
+      "bytes": 3438172,
+      "sha256": "f20ed18debadc2995bb3ff12e2a07393de4dcc62edeab7ff6f073b6d0d50f424",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00023.mp4": {
+      "bytes": 2767173,
+      "sha256": "862f4d258b00258047a936f460b037667af5494fddec2e47b862c5ad31eed3b5",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00024.mp4": {
+      "bytes": 2552366,
+      "sha256": "63115d7e1ebd8b8a56eaa7d56490dfe27beadf54c3997a973025ec9ef653b046",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00025.mp4": {
+      "bytes": 2829588,
+      "sha256": "8b416bd4b4eb5c6e118a09759ac2677c25eb5934b0222d2a8dce7b721649426b",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00026.mp4": {
+      "bytes": 2316163,
+      "sha256": "31a8d68a4e53532c08da02500007954ded6964ed0c664f96e9fe5dfd4d061419",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00027.mp4": {
+      "bytes": 3341711,
+      "sha256": "9d4e5faece2adc7347854021b24e5538c59a9776fa67afb11c80f88584653d67",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00028.mp4": {
+      "bytes": 4206622,
+      "sha256": "07e0eee2ed3add55cdb63aca6cdf023b61d4cfb7688b7c9e085192896e3c98c3",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "videos/00029.mp4": {
+      "bytes": 3592955,
+      "sha256": "8ac2fd4b848fb6a831ee8443f5790f62639929868ab04f1d12c26e40ab29dff5",
+      "frames": 241,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720
+    },
+    "prompts/T1.json": {
+      "bytes": 129850,
+      "sha256": "63cfb5ece4469c95c0c9a761e089e259e61f311e48cc3104eb862d1dd6eeb990",
+      "task_id": "T1",
+      "prompts": 60
+    },
+    "prompts/T2.json": {
+      "bytes": 134001,
+      "sha256": "59f3e773f124a811cea5c63a3c7696f4c50797af7dc1cb47d285a456d8a7356a",
+      "task_id": "T2",
+      "prompts": 60
+    },
+    "prompts/T4.json": {
+      "bytes": 125361,
+      "sha256": "1a4c6065d223c6d4d74135dea3a4ac3025dcef4c23e03901518344eb7097a668",
+      "task_id": "T4",
+      "prompts": 60
+    },
+    "prompts/T3.json": {
+      "bytes": 166402,
+      "sha256": "1d711f4fc834a5167f8d83cde5ce3426c714338f3e63b10cd76e32477287512a",
+      "task_id": "T3",
+      "prompts": 80
+    },
+    "prompts/T7.json": {
+      "bytes": 148073,
+      "sha256": "292cdd8de32d37b9bd42311a9409d5359710780bbf6109de0226d9775835229f",
+      "task_id": "T7",
+      "prompts": 60
+    },
+    "prompts/T8.json": {
+      "bytes": 152315,
+      "sha256": "d5fcda5509207e31eb713b973618323e973592e6e0149321f0fcac026fe9765a",
+      "task_id": "T8",
+      "prompts": 60
+    },
+    "prompts/T5.json": {
+      "bytes": 122178,
+      "sha256": "d92f452e4955ee7695b2bc6535b481c8d23a210bd42214329c5ebc265625fcbb",
+      "task_id": "T5",
+      "prompts": 60
+    },
+    "prompts/T6.json": {
+      "bytes": 166188,
+      "sha256": "79c4e9da977c8c9617971c82322ccc29f7d6570ef0bb0a4f9c7141e5518bc5fc",
+      "task_id": "T6",
+      "prompts": 60
+    },
+    "prompts/T9.json": {
+      "bytes": 524166,
+      "sha256": "25ae57cc5d63b36389e3dce1ef0d233665933ecce15ca4438fa4e09b76ab4fe5",
+      "task_id": "T9",
+      "prompts": 60
+    }
+  }
+}

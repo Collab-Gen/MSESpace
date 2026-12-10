@@ -1,0 +1,13 @@
+# SAM3 requires NumPy 1.x. OpenCV 4.12+ requires NumPy 2 on supported Python.
+numpy==1.26.4
+opencv-python==4.11.0.86
+opencv-python-headless==4.11.0.86
+transformers==5.3.0
+# Optional accelerator package: newer releases changed LayerRepository's API.
+kernels==0.10.2
+timm==1.0.27
+pyiqa==0.1.15.post2
+# pyiqa imports datasets/Arrow; pin the validated binary allocator runtime.
+pyarrow==21.0.0
+datasets==4.4.1
+setuptools<81

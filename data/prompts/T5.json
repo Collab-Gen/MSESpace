@@ -1,0 +1,4732 @@
+[
+  {
+    "sample_id": "00000_T5_0000",
+    "video_id": "00000",
+    "source_video": "00000.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 66
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 67,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 125,
+        "frame_end": 200
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 201,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Barista in white shirt and black apron, main subject, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Person in blue coat, first passes by outside glass door, then sits by window looking at phone, background entity"
+      },
+      {
+        "id": "B2",
+        "desc": "Additional customer in dark clothing sitting at table, background entity"
+      },
+      {
+        "id": "B3",
+        "desc": "Cyclist in dark clothing passing outside window, background dynamic entity"
+      }
+    ],
+    "key_objects": [
+      "White ceramic latte cup",
+      "Stainless steel milk pitcher",
+      "Espresso machine",
+      "Wooden bar counter",
+      "Glass door",
+      "White saucer",
+      "Gray cloth",
+      "Wooden tables and chairs",
+      "Phone"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with golden dusk light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "golden dusk light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "golden dusk light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00000_T7_0000",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00000_T5_0001",
+    "video_id": "00000",
+    "source_video": "00000.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 66
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 67,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 125,
+        "frame_end": 200
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 201,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Barista in white shirt and black apron, main subject, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Person in blue coat, first passes by outside glass door, then sits by window looking at phone, background entity"
+      },
+      {
+        "id": "B2",
+        "desc": "Additional customer in dark clothing sitting at table, background entity"
+      },
+      {
+        "id": "B3",
+        "desc": "Cyclist in dark clothing passing outside window, background dynamic entity"
+      }
+    ],
+    "key_objects": [
+      "White ceramic latte cup",
+      "Stainless steel milk pitcher",
+      "Espresso machine",
+      "Wooden bar counter",
+      "Glass door",
+      "White saucer",
+      "Gray cloth",
+      "Wooden tables and chairs",
+      "Phone"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with narrow white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "narrow white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "narrow white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00000_T7_0001",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00001_T5_0002",
+    "video_id": "00001",
+    "source_video": "00001.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 29
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 30,
+        "frame_end": 77
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 78,
+        "frame_end": 188
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 189,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Black-and-white Border Collie, the protagonist, completing an agility training course, appearing in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Human trainer wearing red jacket, black pants, and white shoes, guiding the Border Collie through the agility course, appearing in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Small white dog sitting near the yellow tunnel, background entity, appearing only in shot 1"
+      },
+      {
+        "id": "B2",
+        "desc": "Person in dark clothing standing on path in distance, background entity, appearing only in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Blue jump bar",
+      "Yellow tunnel",
+      "Wooden seesaw",
+      "Yellow and gray ramp",
+      "Number 15 sign",
+      "Wooden fence",
+      "Grass training field",
+      "Treat"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with golden dusk light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "golden dusk light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "golden dusk light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00001_T7_0002",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00001_T5_0003",
+    "video_id": "00001",
+    "source_video": "00001.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 29
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 30,
+        "frame_end": 77
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 78,
+        "frame_end": 188
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 189,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Black-and-white Border Collie, the protagonist, completing an agility training course, appearing in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Human trainer wearing red jacket, black pants, and white shoes, guiding the Border Collie through the agility course, appearing in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Small white dog sitting near the yellow tunnel, background entity, appearing only in shot 1"
+      },
+      {
+        "id": "B2",
+        "desc": "Person in dark clothing standing on path in distance, background entity, appearing only in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Blue jump bar",
+      "Yellow tunnel",
+      "Wooden seesaw",
+      "Yellow and gray ramp",
+      "Number 15 sign",
+      "Wooden fence",
+      "Grass training field",
+      "Treat"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with warm orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "warm orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "warm orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00001_T7_0003",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00002_T5_0004",
+    "video_id": "00002",
+    "source_video": "00002.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 38
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 39,
+        "frame_end": 131
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 132,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Red toy train with round white headlights, the protagonist, pulling green and purple carriages, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small green wind-up robot with yellow eyes, background character, appears in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "Train tracks",
+      "Building-block station",
+      "Blue arch bridge",
+      "Colorful block buildings",
+      "Plastic trees",
+      "Mini street lamps",
+      "Green train carriage",
+      "Purple train carriage",
+      "Paper airplane",
+      "Central plaza with fountain",
+      "Second building-block station",
+      "Wooden floor"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with green neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "green neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "green neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00002_T7_0004",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00002_T5_0005",
+    "video_id": "00002",
+    "source_video": "00002.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 38
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 39,
+        "frame_end": 131
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 132,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Red toy train with round white headlights, the protagonist, pulling green and purple carriages, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small green wind-up robot with yellow eyes, background character, appears in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "Train tracks",
+      "Building-block station",
+      "Blue arch bridge",
+      "Colorful block buildings",
+      "Plastic trees",
+      "Mini street lamps",
+      "Green train carriage",
+      "Purple train carriage",
+      "Paper airplane",
+      "Central plaza with fountain",
+      "Second building-block station",
+      "Wooden floor"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with deep blue moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "deep blue moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "deep blue moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00002_T7_0005",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00003_T5_0006",
+    "video_id": "00003",
+    "source_video": "00003.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 36
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 37,
+        "frame_end": 118
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 119,
+        "frame_end": 193
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 194,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short dark brown-haired high school girl in dark blue uniform with white collar and blue armbands, protagonist, appears in shots 1-4"
+      },
+      {
+        "id": "C2",
+        "desc": "Black-haired high school boy with glasses in dark blue uniform, supporting character, appears in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Two high school students in dark blue uniforms walking past hallway windows, dynamic background entities, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Small desktop robot",
+      "Screwdriver",
+      "Whiteboard",
+      "Electric fan",
+      "Lab table",
+      "Wooden chairs",
+      "Wall clock",
+      "Glass door",
+      "Tools and equipment",
+      "Small red flag"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with single strong white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "single strong white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "single strong white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00003_T7_0006",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00003_T5_0007",
+    "video_id": "00003",
+    "source_video": "00003.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 36
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 37,
+        "frame_end": 118
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 119,
+        "frame_end": 193
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 194,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short dark brown-haired high school girl in dark blue uniform with white collar and blue armbands, protagonist, appears in shots 1-4"
+      },
+      {
+        "id": "C2",
+        "desc": "Black-haired high school boy with glasses in dark blue uniform, supporting character, appears in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Two high school students in dark blue uniforms walking past hallway windows, dynamic background entities, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Small desktop robot",
+      "Screwdriver",
+      "Whiteboard",
+      "Electric fan",
+      "Lab table",
+      "Wooden chairs",
+      "Wall clock",
+      "Glass door",
+      "Tools and equipment",
+      "Small red flag"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with golden dusk light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "golden dusk light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "golden dusk light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00003_T7_0007",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00004_T5_0008",
+    "video_id": "00004",
+    "source_video": "00004.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 137,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "Sunflower seedling that shows significant growth across shots, from emerging cotyledons to four large leaves with central bud, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small black bee that flies around the sunflower seedling, dynamic background entity, appears in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Gardener's shadow with hat visible through greenhouse glass, static background entity, appears in shot 2"
+      }
+    ],
+    "key_objects": [
+      "向日葵幼苗",
+      "陶土花盆",
+      "喷壶",
+      "温室玻璃",
+      "湿润泥土"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with deep blue moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "deep blue moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "deep blue moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00004_T7_0008",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00004_T5_0009",
+    "video_id": "00004",
+    "source_video": "00004.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 137,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "Sunflower seedling that shows significant growth across shots, from emerging cotyledons to four large leaves with central bud, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Small black bee that flies around the sunflower seedling, dynamic background entity, appears in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Gardener's shadow with hat visible through greenhouse glass, static background entity, appears in shot 2"
+      }
+    ],
+    "key_objects": [
+      "向日葵幼苗",
+      "陶土花盆",
+      "喷壶",
+      "温室玻璃",
+      "湿润泥土"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with warm orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "warm orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "warm orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00004_T7_0009",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00005_T5_0010",
+    "video_id": "00005",
+    "source_video": "00005.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 72
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 73,
+        "frame_end": 150
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 151,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "深色头发扎成发髻的女性医护人员，穿着深蓝色制服，袖子有黄色反光条纹，主角，出现在镜头1、3、4、5"
+      },
+      {
+        "id": "C2",
+        "desc": "短发男性医护人员，穿着深蓝色制服，袖子和裤腿有黄色反光条纹，辅助角色，出现在镜头1、2、4"
+      },
+      {
+        "id": "B1",
+        "desc": "穿白色制服的护士推着医疗车，背景动态实体，出现在镜头1和5"
+      }
+    ],
+    "key_objects": [
+      "救护车",
+      "折叠担架",
+      "医院入口",
+      "路灯",
+      "救护车 rear doors",
+      "急救包",
+      "氧气面罩",
+      "纱布",
+      "剪刀",
+      "蓝色床单",
+      "白色轿车",
+      "医疗车"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with blue neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "blue neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "blue neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00005_T7_0010",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00005_T5_0011",
+    "video_id": "00005",
+    "source_video": "00005.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 72
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 73,
+        "frame_end": 150
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 151,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "深色头发扎成发髻的女性医护人员，穿着深蓝色制服，袖子有黄色反光条纹，主角，出现在镜头1、3、4、5"
+      },
+      {
+        "id": "C2",
+        "desc": "短发男性医护人员，穿着深蓝色制服，袖子和裤腿有黄色反光条纹，辅助角色，出现在镜头1、2、4"
+      },
+      {
+        "id": "B1",
+        "desc": "穿白色制服的护士推着医疗车，背景动态实体，出现在镜头1和5"
+      }
+    ],
+    "key_objects": [
+      "救护车",
+      "折叠担架",
+      "医院入口",
+      "路灯",
+      "救护车 rear doors",
+      "急救包",
+      "氧气面罩",
+      "纱布",
+      "剪刀",
+      "蓝色床单",
+      "白色轿车",
+      "医疗车"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with red neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "red neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "red neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00005_T7_0011",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00006_T5_0012",
+    "video_id": "00006",
+    "source_video": "00006.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Brown squirrel with bushy tail wearing blue scarf, main character, holds acorn basket, appears in shots 1 and 4"
+      },
+      {
+        "id": "A2",
+        "desc": "Chubby gray raccoon with black facial markings and ringed tail, main character, appears in shots 2 and 4"
+      },
+      {
+        "id": "A3",
+        "desc": "Brown fawn with white spots and large ears, main character, appears in shots 3 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Small yellow bird and green frog, dynamic background entities, appear in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "acorn basket",
+      "tree hollow",
+      "acorn",
+      "mushrooms",
+      "tree roots",
+      "red berries",
+      "stream stones",
+      "stream water",
+      "white wildflower",
+      "grass blades",
+      "butterfly",
+      "autumn leaves",
+      "forest rocks"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with blue moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "blue moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "blue moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00006_T7_0012",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00006_T5_0013",
+    "video_id": "00006",
+    "source_video": "00006.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Brown squirrel with bushy tail wearing blue scarf, main character, holds acorn basket, appears in shots 1 and 4"
+      },
+      {
+        "id": "A2",
+        "desc": "Chubby gray raccoon with black facial markings and ringed tail, main character, appears in shots 2 and 4"
+      },
+      {
+        "id": "A3",
+        "desc": "Brown fawn with white spots and large ears, main character, appears in shots 3 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Small yellow bird and green frog, dynamic background entities, appear in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "acorn basket",
+      "tree hollow",
+      "acorn",
+      "mushrooms",
+      "tree roots",
+      "red berries",
+      "stream stones",
+      "stream water",
+      "white wildflower",
+      "grass blades",
+      "butterfly",
+      "autumn leaves",
+      "forest rocks"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with cool white fluorescent light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "cool white fluorescent light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "cool white fluorescent light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00006_T7_0013",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00007_T5_0014",
+    "video_id": "00007",
+    "source_video": "00007.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 42
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 43,
+        "frame_end": 82
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 83,
+        "frame_end": 113
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 114,
+        "frame_end": 142
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 143,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Engineer wearing white hard hat, yellow safety vest, and blue shirt, operating tablet to control drone, main supporting character appearing in shots 1, 4, and 5"
+      },
+      {
+        "id": "M1",
+        "desc": "Black industrial quadcopter drone with red indicator lights and dual-lens camera, protagonist performing bridge inspection, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Large white commercial boat moving slowly on river below bridge, dynamic background entity appearing in shots 3 and 5"
+      }
+    ],
+    "key_objects": [
+      "Quadcopter drone",
+      "Tablet",
+      "Steel bridge",
+      "Landing pad",
+      "Bridge cables",
+      "Bridge crack",
+      "Tablet interface"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with magenta and cyan neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "magenta and cyan neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "magenta and cyan neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00007_T7_0014",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00007_T5_0015",
+    "video_id": "00007",
+    "source_video": "00007.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 42
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 43,
+        "frame_end": 82
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 83,
+        "frame_end": 113
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 114,
+        "frame_end": 142
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 143,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Engineer wearing white hard hat, yellow safety vest, and blue shirt, operating tablet to control drone, main supporting character appearing in shots 1, 4, and 5"
+      },
+      {
+        "id": "M1",
+        "desc": "Black industrial quadcopter drone with red indicator lights and dual-lens camera, protagonist performing bridge inspection, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Large white commercial boat moving slowly on river below bridge, dynamic background entity appearing in shots 3 and 5"
+      }
+    ],
+    "key_objects": [
+      "Quadcopter drone",
+      "Tablet",
+      "Steel bridge",
+      "Landing pad",
+      "Bridge cables",
+      "Bridge crack",
+      "Tablet interface"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with cool white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "cool white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "cool white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00007_T7_0015",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00008_T5_0016",
+    "video_id": "00008",
+    "source_video": "00008.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 54
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 55,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 165
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 166,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "R1",
+        "desc": "白色配送机器人，带有蓝色圆形眼睛表情，主角，出现在镜头1-4"
+      },
+      {
+        "id": "A1",
+        "desc": "橙色小猫，背景动态实体，出现在镜头1和4"
+      },
+      {
+        "id": "R2",
+        "desc": "绿色圆形清洁机器人，远处背景实体，出现在镜头2"
+      },
+      {
+        "id": "C1",
+        "desc": "水果摊摊主，穿蓝色上衣，出现在镜头1"
+      },
+      {
+        "id": "C2",
+        "desc": "取货人，仅可见手，出现在镜头4"
+      },
+      {
+        "id": "G1",
+        "desc": "市场顾客群体，背景人群，出现在镜头1和3"
+      }
+    ],
+    "key_objects": [
+      "纸袋包裹",
+      "水果摊",
+      "QR码",
+      "红色条纹遮阳篷",
+      "木箱",
+      "取货窗口",
+      "鹅卵石路面",
+      "水果和蔬菜",
+      "木桶",
+      "黄色条纹遮阳篷"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with silver moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "silver moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "silver moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00008_T7_0016",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00008_T5_0017",
+    "video_id": "00008",
+    "source_video": "00008.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 54
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 55,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 165
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 166,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "R1",
+        "desc": "白色配送机器人，带有蓝色圆形眼睛表情，主角，出现在镜头1-4"
+      },
+      {
+        "id": "A1",
+        "desc": "橙色小猫，背景动态实体，出现在镜头1和4"
+      },
+      {
+        "id": "R2",
+        "desc": "绿色圆形清洁机器人，远处背景实体，出现在镜头2"
+      },
+      {
+        "id": "C1",
+        "desc": "水果摊摊主，穿蓝色上衣，出现在镜头1"
+      },
+      {
+        "id": "C2",
+        "desc": "取货人，仅可见手，出现在镜头4"
+      },
+      {
+        "id": "G1",
+        "desc": "市场顾客群体，背景人群，出现在镜头1和3"
+      }
+    ],
+    "key_objects": [
+      "纸袋包裹",
+      "水果摊",
+      "QR码",
+      "红色条纹遮阳篷",
+      "木箱",
+      "取货窗口",
+      "鹅卵石路面",
+      "水果和蔬菜",
+      "木桶",
+      "黄色条纹遮阳篷"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with deep orange dusk light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "deep orange dusk light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "deep orange dusk light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00008_T7_0017",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00009_T5_0018",
+    "video_id": "00009",
+    "source_video": "00009.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 84
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 85,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "戴棕色贝雷帽、穿蓝绿色夹克的中年男性街头画家，主角，出现在镜头1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "远处模糊的行人群体，穿着各色服装，背景动态实体，出现在镜头1和3"
+      },
+      {
+        "id": "A1",
+        "desc": "灰黑色鸽子群体，在画家附近地面活动，出现在镜头1和2"
+      }
+    ],
+    "key_objects": [
+      "画架",
+      "画板",
+      "调色板",
+      "画笔",
+      "折叠椅",
+      "喷泉",
+      "路灯",
+      "鹅卵石地面",
+      "带柱廊的古典建筑",
+      "橙红色建筑立面",
+      "溶剂罐"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with cold blue moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "cold blue moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "cold blue moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00009_T7_0018",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00009_T5_0019",
+    "video_id": "00009",
+    "source_video": "00009.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 84
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 85,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "戴棕色贝雷帽、穿蓝绿色夹克的中年男性街头画家，主角，出现在镜头1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "远处模糊的行人群体，穿着各色服装，背景动态实体，出现在镜头1和3"
+      },
+      {
+        "id": "A1",
+        "desc": "灰黑色鸽子群体，在画家附近地面活动，出现在镜头1和2"
+      }
+    ],
+    "key_objects": [
+      "画架",
+      "画板",
+      "调色板",
+      "画笔",
+      "折叠椅",
+      "喷泉",
+      "路灯",
+      "鹅卵石地面",
+      "带柱廊的古典建筑",
+      "橙红色建筑立面",
+      "溶剂罐"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with narrow white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "narrow white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "narrow white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00009_T7_0019",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00010_T5_0020",
+    "video_id": "00010",
+    "source_video": "00010.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 115
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 116,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Long-haired orange-and-white cat with distinct facial markings, protagonist, exploring bakery, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Person in pink shirt (with red cap in shot 4) walking past outside bakery, dynamic background entity, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "Orange-and-white cat",
+      "Baguette in paper bag",
+      "Flour paw prints",
+      "Wooden furniture",
+      "Glass display case",
+      "Flour pile",
+      "Butter croissant",
+      "Glass door",
+      "Storefront sign"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with narrow white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "narrow white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "narrow white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00010_T7_0020",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00010_T5_0021",
+    "video_id": "00010",
+    "source_video": "00010.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 115
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 116,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Long-haired orange-and-white cat with distinct facial markings, protagonist, exploring bakery, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Person in pink shirt (with red cap in shot 4) walking past outside bakery, dynamic background entity, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "Orange-and-white cat",
+      "Baguette in paper bag",
+      "Flour paw prints",
+      "Wooden furniture",
+      "Glass display case",
+      "Flour pile",
+      "Butter croissant",
+      "Glass door",
+      "Storefront sign"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with red neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "red neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "red neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00010_T7_0021",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00011_T5_0022",
+    "video_id": "00011",
+    "source_video": "00011.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 89,
+        "frame_end": 148
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 149,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "White clay astronaut figure with silver helmet and gloves, protagonist, appears in all shots"
+      },
+      {
+        "id": "G1",
+        "desc": "Small green spherical alien with large white googly eyes, background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "Cardboard rocket",
+      "Blue wrench",
+      "Silver tape",
+      "Red button",
+      "Silver nut and bolt",
+      "White smoke effect",
+      "Rocket tail light",
+      "Red flag on pole"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with warm orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "warm orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "warm orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00011_T7_0022",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00011_T5_0023",
+    "video_id": "00011",
+    "source_video": "00011.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 48
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 49,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 89,
+        "frame_end": 148
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 149,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "White clay astronaut figure with silver helmet and gloves, protagonist, appears in all shots"
+      },
+      {
+        "id": "G1",
+        "desc": "Small green spherical alien with large white googly eyes, background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "Cardboard rocket",
+      "Blue wrench",
+      "Silver tape",
+      "Red button",
+      "Silver nut and bolt",
+      "White smoke effect",
+      "Rocket tail light",
+      "Red flag on pole"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with dim orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "dim orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "dim orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00011_T7_0023",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00012_T5_0024",
+    "video_id": "00012",
+    "source_video": "00012.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 50
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 51,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 97,
+        "frame_end": 133
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 134,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of nighttime commuters with dark umbrellas, main group subject, appearing in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Food-delivery scooter rider in bright yellow jacket, dynamic background entity, appearing in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Bus passengers boarding and exiting, background entities, appearing in shot 2"
+      },
+      {
+        "id": "B3",
+        "desc": "Pedestrians with colorful umbrellas crossing intersection, background entities, appearing in shot 4"
+      }
+    ],
+    "key_objects": [
+      "地铁入口",
+      "公交车",
+      "出租车灯牌",
+      "斑马线",
+      "霓虹广告牌"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with red neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "red neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "red neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00012_T7_0024",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00012_T5_0025",
+    "video_id": "00012",
+    "source_video": "00012.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 50
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 51,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 97,
+        "frame_end": 133
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 134,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of nighttime commuters with dark umbrellas, main group subject, appearing in shots 1 and 4"
+      },
+      {
+        "id": "B1",
+        "desc": "Food-delivery scooter rider in bright yellow jacket, dynamic background entity, appearing in shot 2"
+      },
+      {
+        "id": "B2",
+        "desc": "Bus passengers boarding and exiting, background entities, appearing in shot 2"
+      },
+      {
+        "id": "B3",
+        "desc": "Pedestrians with colorful umbrellas crossing intersection, background entities, appearing in shot 4"
+      }
+    ],
+    "key_objects": [
+      "地铁入口",
+      "公交车",
+      "出租车灯牌",
+      "斑马线",
+      "霓虹广告牌"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with cold blue moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "cold blue moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "cold blue moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00012_T7_0025",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00013_T5_0026",
+    "video_id": "00013",
+    "source_video": "00013.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 24
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 25,
+        "frame_end": 97
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 98,
+        "frame_end": 150
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 151,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Head chef in white uniform with short brown hair, protagonist, appears in all shots"
+      }
+    ],
+    "key_objects": [
+      "White round plate",
+      "Piping bag",
+      "Metal container",
+      "Cream domes",
+      "Piping nozzle",
+      "Raspberry sauce",
+      "Squeeze bottle",
+      "Mint leaf",
+      "Service bell",
+      "Stainless steel counter",
+      "Metal shelving"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with narrow white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "narrow white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "narrow white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00013_T7_0026",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00013_T5_0027",
+    "video_id": "00013",
+    "source_video": "00013.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 24
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 25,
+        "frame_end": 97
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 98,
+        "frame_end": 150
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 151,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Head chef in white uniform with short brown hair, protagonist, appears in all shots"
+      }
+    ],
+    "key_objects": [
+      "White round plate",
+      "Piping bag",
+      "Metal container",
+      "Cream domes",
+      "Piping nozzle",
+      "Raspberry sauce",
+      "Squeeze bottle",
+      "Mint leaf",
+      "Service bell",
+      "Stainless steel counter",
+      "Metal shelving"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with green fluorescent light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "green fluorescent light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "green fluorescent light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00013_T7_0027",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00014_T5_0028",
+    "video_id": "00014",
+    "source_video": "00014.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Golden-red koi fish with orange and yellow scale patterns, protagonist, appears in all shots"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue dragonfly with transparent wings, secondary animal, appears in shot 2"
+      },
+      {
+        "id": "B1",
+        "desc": "Tiny figure possibly representing a little girl on stone bridge, background entity, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Lotus leaves",
+      "Cherry blossom petals",
+      "Stone bridge",
+      "Bamboo water spout",
+      "Stone lantern",
+      "Moss-covered rocks",
+      "Water ripples",
+      "Lotus stems"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with hard white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "hard white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "hard white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00014_T7_0028",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00014_T5_0029",
+    "video_id": "00014",
+    "source_video": "00014.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Golden-red koi fish with orange and yellow scale patterns, protagonist, appears in all shots"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue dragonfly with transparent wings, secondary animal, appears in shot 2"
+      },
+      {
+        "id": "B1",
+        "desc": "Tiny figure possibly representing a little girl on stone bridge, background entity, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Lotus leaves",
+      "Cherry blossom petals",
+      "Stone bridge",
+      "Bamboo water spout",
+      "Stone lantern",
+      "Moss-covered rocks",
+      "Water ripples",
+      "Lotus stems"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with ultraviolet light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "ultraviolet light look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "ultraviolet light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00014_T7_0029",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00015_T5_0030",
+    "video_id": "00015",
+    "source_video": "00015.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 45
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 46,
+        "frame_end": 97
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 98,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 137,
+        "frame_end": 197
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 198,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "V1",
+        "desc": "Red classic car with chrome details and whitewall tires, the vehicle protagonist, appearing in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Mechanic wearing gray clothing, supporting character, appearing in shots 1, 3, 5"
+      },
+      {
+        "id": "C2",
+        "desc": "Second mechanic wearing gray clothing, additional supporting character not mentioned in source, appearing only in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Red classic car",
+      "Garage roller door",
+      "Polishing cloth",
+      "Wrench",
+      "Chrome side mirror",
+      "Tool shelves",
+      "Workbenches",
+      "Ceiling fan",
+      "Engine bay",
+      "Work lights",
+      "Chrome valve cover",
+      "Cooling fan",
+      "Engine hoses",
+      "Whitewall tire",
+      "Chrome hubcap",
+      "Car fender"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with small warm yellow spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "small warm yellow spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "small warm yellow spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00015_T7_0030",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00015_T5_0031",
+    "video_id": "00015",
+    "source_video": "00015.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 45
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 46,
+        "frame_end": 97
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 98,
+        "frame_end": 136
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 137,
+        "frame_end": 197
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 198,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "V1",
+        "desc": "Red classic car with chrome details and whitewall tires, the vehicle protagonist, appearing in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Mechanic wearing gray clothing, supporting character, appearing in shots 1, 3, 5"
+      },
+      {
+        "id": "C2",
+        "desc": "Second mechanic wearing gray clothing, additional supporting character not mentioned in source, appearing only in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Red classic car",
+      "Garage roller door",
+      "Polishing cloth",
+      "Wrench",
+      "Chrome side mirror",
+      "Tool shelves",
+      "Workbenches",
+      "Ceiling fan",
+      "Engine bay",
+      "Work lights",
+      "Chrome valve cover",
+      "Cooling fan",
+      "Engine hoses",
+      "Whitewall tire",
+      "Chrome hubcap",
+      "Car fender"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with cool white side light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "cool white side light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "cool white side light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00015_T7_0031",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00016_T5_0032",
+    "video_id": "00016",
+    "source_video": "00016.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 121
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 122,
+        "frame_end": 176
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 177,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "漂浮岛屿中央的蓝色发光树，主角，出现在所有镜头中"
+      }
+    ],
+    "key_objects": [
+      "蓝色发光树",
+      "漂浮岛屿",
+      "水晶石",
+      "云海",
+      "风车岛屿",
+      "发光花朵",
+      "瀑布",
+      "蓝色落叶",
+      "树中火花",
+      "高大草叶"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with warm orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "warm orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "warm orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00016_T7_0032",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00016_T5_0033",
+    "video_id": "00016",
+    "source_video": "00016.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 121
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 122,
+        "frame_end": 176
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 177,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "P1",
+        "desc": "漂浮岛屿中央的蓝色发光树，主角，出现在所有镜头中"
+      }
+    ],
+    "key_objects": [
+      "蓝色发光树",
+      "漂浮岛屿",
+      "水晶石",
+      "云海",
+      "风车岛屿",
+      "发光花朵",
+      "瀑布",
+      "蓝色落叶",
+      "树中火花",
+      "高大草叶"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with blue neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "blue neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "blue neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00016_T7_0033",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00017_T5_0034",
+    "video_id": "00017",
+    "source_video": "00017.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 24
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 25,
+        "frame_end": 89
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 90,
+        "frame_end": 132
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 133,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Young bride with dark brown hair in updo, wearing ivory lace wedding dress and silver beaded headpiece, main protagonist, appears in shots 1-4"
+      },
+      {
+        "id": "C2",
+        "desc": "Older female seamstress with light skin tone, wearing blue shirt and silver ring, assistant, appears in shots 1-2, 4 and hands visible in shot 3"
+      },
+      {
+        "id": "B1",
+        "desc": "Young flower girl in white dress carrying light pink flower basket, background entity, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Wedding dress",
+      "Three-panel mirror",
+      "Round pedestal",
+      "Veil with headpiece",
+      "Doorway with glass panels",
+      "Light cream curtains",
+      "Flower basket",
+      "Silver ring",
+      "White chair and table"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with full moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "full moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "full moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00017_T7_0034",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00017_T5_0035",
+    "video_id": "00017",
+    "source_video": "00017.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 24
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 25,
+        "frame_end": 89
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 90,
+        "frame_end": 132
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 133,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Young bride with dark brown hair in updo, wearing ivory lace wedding dress and silver beaded headpiece, main protagonist, appears in shots 1-4"
+      },
+      {
+        "id": "C2",
+        "desc": "Older female seamstress with light skin tone, wearing blue shirt and silver ring, assistant, appears in shots 1-2, 4 and hands visible in shot 3"
+      },
+      {
+        "id": "B1",
+        "desc": "Young flower girl in white dress carrying light pink flower basket, background entity, appears in shot 1"
+      }
+    ],
+    "key_objects": [
+      "Wedding dress",
+      "Three-panel mirror",
+      "Round pedestal",
+      "Veil with headpiece",
+      "Doorway with glass panels",
+      "Light cream curtains",
+      "Flower basket",
+      "Silver ring",
+      "White chair and table"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with purple neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "purple neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "purple neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00017_T7_0035",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00018_T5_0036",
+    "video_id": "00018",
+    "source_video": "00018.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 173
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 174,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Yellow wind-up duck toy with orange beak and feet, protagonist, winner of the race, appears in shots 1-3"
+      },
+      {
+        "id": "T2",
+        "desc": "Blue tin toy car with expressive eyes and white accents, racing companion, appears in shots 1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "Spring-loaded clown toy with colorful outfit, dynamic background entity on toy box, appears in shots 1 and 3"
+      }
+    ],
+    "key_objects": [
+      "Building blocks",
+      "Finish flags",
+      "Toy box",
+      "Paper airplane",
+      "Colorful balls",
+      "Window",
+      "Wind-up key",
+      "Cartoon stars"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with bright noon sunlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "bright noon sunlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "bright noon sunlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00018_T7_0036",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00018_T5_0037",
+    "video_id": "00018",
+    "source_video": "00018.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 44
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 45,
+        "frame_end": 173
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 174,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Yellow wind-up duck toy with orange beak and feet, protagonist, winner of the race, appears in shots 1-3"
+      },
+      {
+        "id": "T2",
+        "desc": "Blue tin toy car with expressive eyes and white accents, racing companion, appears in shots 1-3"
+      },
+      {
+        "id": "B1",
+        "desc": "Spring-loaded clown toy with colorful outfit, dynamic background entity on toy box, appears in shots 1 and 3"
+      }
+    ],
+    "key_objects": [
+      "Building blocks",
+      "Finish flags",
+      "Toy box",
+      "Paper airplane",
+      "Colorful balls",
+      "Window",
+      "Wind-up key",
+      "Cartoon stars"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with pink neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "pink neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "pink neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00018_T7_0037",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00019_T5_0038",
+    "video_id": "00019",
+    "source_video": "00019.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 57
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 58,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 117,
+        "frame_end": 175
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 176,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Chestnut brown horse with white facial marking and white ankle markings, the protagonist, appears in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Human rider wearing black helmet, dark blue jacket, white pants, and black boots, the supporting protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Staff member in dark clothing leading a brown and white pony, dynamic background entities, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "White jump with green markers",
+      "Wooden fence",
+      "Sand arena",
+      "Green trees",
+      "Blue sky",
+      "Jump number identifier",
+      "Navy blue saddle pad",
+      "Reins",
+      "Horse leg protection",
+      "Flying sand particles"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00019_T7_0038",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00019_T5_0039",
+    "video_id": "00019",
+    "source_video": "00019.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 57
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 58,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 117,
+        "frame_end": 175
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 176,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "Chestnut brown horse with white facial marking and white ankle markings, the protagonist, appears in all shots"
+      },
+      {
+        "id": "C1",
+        "desc": "Human rider wearing black helmet, dark blue jacket, white pants, and black boots, the supporting protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Staff member in dark clothing leading a brown and white pony, dynamic background entities, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "White jump with green markers",
+      "Wooden fence",
+      "Sand arena",
+      "Green trees",
+      "Blue sky",
+      "Jump number identifier",
+      "Navy blue saddle pad",
+      "Reins",
+      "Horse leg protection",
+      "Flying sand particles"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00019_T7_0039",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00020_T5_0040",
+    "video_id": "00020",
+    "source_video": "00020.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 132
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 133,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of approximately 20-25 museum visitors wearing various colored clothing, moving slowly throughout exhibition space, appears in shot 1"
+      },
+      {
+        "id": "B1",
+        "desc": "Individual visitor wearing brown coat and red scarf, walking past display case, appears in shot 2"
+      }
+    ],
+    "key_objects": [
+      "Marble sculpture",
+      "Round pedestal",
+      "Barrier ropes",
+      "Wooden floor",
+      "Bronze mask",
+      "Glass display case",
+      "Exhibition wall text"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with silver moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "silver moonlight look",
+      "applicable_shots": [
+        1,
+        2
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "silver moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00020_T7_0040",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00020_T5_0041",
+    "video_id": "00020",
+    "source_video": "00020.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 132
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 133,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "G1",
+        "desc": "Group of approximately 20-25 museum visitors wearing various colored clothing, moving slowly throughout exhibition space, appears in shot 1"
+      },
+      {
+        "id": "B1",
+        "desc": "Individual visitor wearing brown coat and red scarf, walking past display case, appears in shot 2"
+      }
+    ],
+    "key_objects": [
+      "Marble sculpture",
+      "Round pedestal",
+      "Barrier ropes",
+      "Wooden floor",
+      "Bronze mask",
+      "Glass display case",
+      "Exhibition wall text"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with deep orange dusk light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "deep orange dusk light look",
+      "applicable_shots": [
+        1,
+        2
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "deep orange dusk light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00020_T7_0041",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00021_T5_0042",
+    "video_id": "00021",
+    "source_video": "00021.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 52
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 53,
+        "frame_end": 108
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 109,
+        "frame_end": 168
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 169,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "N1",
+        "desc": "Coastline with black reef rocks, waves, and white lighthouse as the primary natural subject, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Flock of seagulls flying in distance and small white boat on horizon, dynamic background entities"
+      }
+    ],
+    "key_objects": [
+      "Reef rocks",
+      "Sea spray",
+      "Lighthouse",
+      "Seagulls",
+      "Seaweed",
+      "Tide pool",
+      "Fishing boat",
+      "Seashells",
+      "Lighthouse beam"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with infrared light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "infrared light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "infrared light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00021_T7_0042",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00021_T5_0043",
+    "video_id": "00021",
+    "source_video": "00021.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 52
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 53,
+        "frame_end": 108
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 109,
+        "frame_end": 168
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 169,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "N1",
+        "desc": "Coastline with black reef rocks, waves, and white lighthouse as the primary natural subject, appearing in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Flock of seagulls flying in distance and small white boat on horizon, dynamic background entities"
+      }
+    ],
+    "key_objects": [
+      "Reef rocks",
+      "Sea spray",
+      "Lighthouse",
+      "Seagulls",
+      "Seaweed",
+      "Tide pool",
+      "Fishing boat",
+      "Seashells",
+      "Lighthouse beam"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with green fluorescent light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "green fluorescent light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "green fluorescent light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00021_T7_0043",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00022_T5_0044",
+    "video_id": "00022",
+    "source_video": "00022.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 57
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 58,
+        "frame_end": 104
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 105,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 149
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 150,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "R1",
+        "desc": "白色六轮火星车，带有蓝色太阳能板和蓝色发光轮缘，主角，出现在所有镜头"
+      },
+      {
+        "id": "B1",
+        "desc": "棕色尘暴柱，背景动态实体，出现在镜头1和6"
+      },
+      {
+        "id": "B2",
+        "desc": "天空中的明亮轨道器光点，背景动态实体，出现在镜头3"
+      },
+      {
+        "id": "G1",
+        "desc": "散落在火星表面的黑色岩石群，静态环境元素，出现在所有镜头"
+      }
+    ],
+    "key_objects": [
+      "机械臂",
+      "车轮",
+      "太阳能板",
+      "红色沙地",
+      "尘暴",
+      "目标岩石",
+      "钻头",
+      "岩石粉末",
+      "岩石样本",
+      "样本管",
+      "指示灯",
+      "车辙",
+      "警示标志",
+      "山丘"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with infrared light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "infrared light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "infrared light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00022_T7_0044",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00022_T5_0045",
+    "video_id": "00022",
+    "source_video": "00022.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 57
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 58,
+        "frame_end": 104
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 105,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 149
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 150,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "R1",
+        "desc": "白色六轮火星车，带有蓝色太阳能板和蓝色发光轮缘，主角，出现在所有镜头"
+      },
+      {
+        "id": "B1",
+        "desc": "棕色尘暴柱，背景动态实体，出现在镜头1和6"
+      },
+      {
+        "id": "B2",
+        "desc": "天空中的明亮轨道器光点，背景动态实体，出现在镜头3"
+      },
+      {
+        "id": "G1",
+        "desc": "散落在火星表面的黑色岩石群，静态环境元素，出现在所有镜头"
+      }
+    ],
+    "key_objects": [
+      "机械臂",
+      "车轮",
+      "太阳能板",
+      "红色沙地",
+      "尘暴",
+      "目标岩石",
+      "钻头",
+      "岩石粉末",
+      "岩石样本",
+      "样本管",
+      "指示灯",
+      "车辙",
+      "警示标志",
+      "山丘"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with colorful neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "colorful neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "colorful neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00022_T7_0045",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00023_T5_0046",
+    "video_id": "00023",
+    "source_video": "00023.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 53
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 54,
+        "frame_end": 80
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 81,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 117,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "穿着深蓝色紧身衣和浅粉色紧身裤的女性芭蕾舞者，主角，出现在镜头1-5"
+      },
+      {
+        "id": "B1",
+        "desc": "镜子中可见的两位穿着深蓝色紧身衣的舞者，背景群体，出现在镜头1、2、4、5"
+      }
+    ],
+    "key_objects": [
+      "排练镜",
+      "木质地板",
+      "蓝色水瓶",
+      "芭蕾舞鞋",
+      "木质把杆",
+      "窗户",
+      "紧急出口标识"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with green fluorescent light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "green fluorescent light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "green fluorescent light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00023_T7_0046",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00023_T5_0047",
+    "video_id": "00023",
+    "source_video": "00023.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 53
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 54,
+        "frame_end": 80
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 81,
+        "frame_end": 116
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 117,
+        "frame_end": 164
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 165,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "穿着深蓝色紧身衣和浅粉色紧身裤的女性芭蕾舞者，主角，出现在镜头1-5"
+      },
+      {
+        "id": "B1",
+        "desc": "镜子中可见的两位穿着深蓝色紧身衣的舞者，背景群体，出现在镜头1、2、4、5"
+      }
+    ],
+    "key_objects": [
+      "排练镜",
+      "木质地板",
+      "蓝色水瓶",
+      "芭蕾舞鞋",
+      "木质把杆",
+      "窗户",
+      "紧急出口标识"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with warm yellow spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "warm yellow spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "warm yellow spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00023_T7_0047",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00024_T5_0048",
+    "video_id": "00024",
+    "source_video": "00024.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 45
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 46,
+        "frame_end": 89
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 90,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "黑发黑眸的年轻拉面学徒，穿黑色传统服装，主角，出现在镜头1-4"
+      },
+      {
+        "id": "C2",
+        "desc": "灰发年长的拉面师傅，穿灰色传统服装，监督者，出现在镜头1和4"
+      }
+    ],
+    "key_objects": [
+      "拉面碗",
+      "竹筛",
+      "煮面锅",
+      "长筷子",
+      "叉烧肉片",
+      "葱花",
+      "溏心蛋",
+      "菜单板",
+      "招财猫摆件",
+      "木质柜台",
+      "吊灯",
+      "推拉门",
+      "调味品容器",
+      "筷子筒",
+      "小蜡烛"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with cool white fluorescent light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "cool white fluorescent light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "cool white fluorescent light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00024_T7_0048",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00024_T5_0049",
+    "video_id": "00024",
+    "source_video": "00024.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 45
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 46,
+        "frame_end": 89
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 90,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 173,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "黑发黑眸的年轻拉面学徒，穿黑色传统服装，主角，出现在镜头1-4"
+      },
+      {
+        "id": "C2",
+        "desc": "灰发年长的拉面师傅，穿灰色传统服装，监督者，出现在镜头1和4"
+      }
+    ],
+    "key_objects": [
+      "拉面碗",
+      "竹筛",
+      "煮面锅",
+      "长筷子",
+      "叉烧肉片",
+      "葱花",
+      "溏心蛋",
+      "菜单板",
+      "招财猫摆件",
+      "木质柜台",
+      "吊灯",
+      "推拉门",
+      "调味品容器",
+      "筷子筒",
+      "小蜡烛"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with small white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "small white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "small white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00024_T7_0049",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00025_T5_0050",
+    "video_id": "00025",
+    "source_video": "00025.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "White egret with long neck, main subject in shot 1, standing in shallow water"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue-green and orange kingfisher with dark blue head, main subject in shot 2, perched on dead branch"
+      },
+      {
+        "id": "A3",
+        "desc": "Three brown ducks with darker patterns, main subjects in shot 3, swimming in formation"
+      },
+      {
+        "id": "B1",
+        "desc": "Possible distant human figure, background entity in shot 1, potentially on boardwalk"
+      }
+    ],
+    "key_objects": [
+      "Reeds",
+      "Shallow water flats",
+      "Wooden boardwalk",
+      "Dead branch",
+      "Foreground leafy plants",
+      "Water reflections"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with silver moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "silver moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "silver moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00025_T7_0050",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00025_T5_0051",
+    "video_id": "00025",
+    "source_video": "00025.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 88
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 89,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "A1",
+        "desc": "White egret with long neck, main subject in shot 1, standing in shallow water"
+      },
+      {
+        "id": "A2",
+        "desc": "Blue-green and orange kingfisher with dark blue head, main subject in shot 2, perched on dead branch"
+      },
+      {
+        "id": "A3",
+        "desc": "Three brown ducks with darker patterns, main subjects in shot 3, swimming in formation"
+      },
+      {
+        "id": "B1",
+        "desc": "Possible distant human figure, background entity in shot 1, potentially on boardwalk"
+      }
+    ],
+    "key_objects": [
+      "Reeds",
+      "Shallow water flats",
+      "Wooden boardwalk",
+      "Dead branch",
+      "Foreground leafy plants",
+      "Water reflections"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with blue-orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "blue-orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "blue-orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00025_T7_0051",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00026_T5_0052",
+    "video_id": "00026",
+    "source_video": "00026.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 97,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Red clay teapot with googly eyes, main protagonist, appears in shot 1"
+      },
+      {
+        "id": "O2",
+        "desc": "Light brown wooden spoon, supporting protagonist, appears in shot 2"
+      },
+      {
+        "id": "B1",
+        "desc": "Red cherry tomato, dynamic background entity, appears in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "cutting board",
+      "flour",
+      "sugar cube",
+      "blue bowl",
+      "flour jar",
+      "tiled wall",
+      "wooden table"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with bright noon sunlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "bright noon sunlight look",
+      "applicable_shots": [
+        1,
+        2
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "bright noon sunlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00026_T7_0052",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00026_T5_0053",
+    "video_id": "00026",
+    "source_video": "00026.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 96
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 97,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "T1",
+        "desc": "Red clay teapot with googly eyes, main protagonist, appears in shot 1"
+      },
+      {
+        "id": "O2",
+        "desc": "Light brown wooden spoon, supporting protagonist, appears in shot 2"
+      },
+      {
+        "id": "B1",
+        "desc": "Red cherry tomato, dynamic background entity, appears in shots 1 and 2"
+      }
+    ],
+    "key_objects": [
+      "cutting board",
+      "flour",
+      "sugar cube",
+      "blue bowl",
+      "flour jar",
+      "tiled wall",
+      "wooden table"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with golden dusk light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "golden dusk light look",
+      "applicable_shots": [
+        1,
+        2
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "golden dusk light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00026_T7_0053",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00027_T5_0054",
+    "video_id": "00027",
+    "source_video": "00027.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 71
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 72,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Female bicycle mechanic wearing gray jacket with 'PELOTON' logo and blue jeans, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Cyclist in red clothing riding past outside workshop window, dynamic background entity, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "Black road bike",
+      "Blue repair stand",
+      "Silver chain",
+      "Rear derailleur",
+      "Hanging bicycle wheels",
+      "Large workshop windows",
+      "Organized tool wall",
+      "Chain lube bottle",
+      "Cassette cogs",
+      "Torque wrench"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with single warm white spotlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "single warm white spotlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "single warm white spotlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00027_T7_0054",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00027_T5_0055",
+    "video_id": "00027",
+    "source_video": "00027.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 71
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 72,
+        "frame_end": 112
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 113,
+        "frame_end": 169
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 170,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Female bicycle mechanic wearing gray jacket with 'PELOTON' logo and blue jeans, protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Cyclist in red clothing riding past outside workshop window, dynamic background entity, appears in shots 1 and 4"
+      }
+    ],
+    "key_objects": [
+      "Black road bike",
+      "Blue repair stand",
+      "Silver chain",
+      "Rear derailleur",
+      "Hanging bicycle wheels",
+      "Large workshop windows",
+      "Organized tool wall",
+      "Chain lube bottle",
+      "Cassette cogs",
+      "Torque wrench"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with blue moonlight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "blue moonlight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "blue moonlight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00027_T7_0055",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00028_T5_0056",
+    "video_id": "00028",
+    "source_video": "00028.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 103
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 104,
+        "frame_end": 144
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 145,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short-haired gardener in light blue shirt and navy blue pants, main protagonist, appears in shots 1, 3, 4, 5"
+      },
+      {
+        "id": "R1",
+        "desc": "Small white and silver gardening robot with extendable arm and screen, main protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Black delivery drone flying in background sky, dynamic background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "屋顶菜箱",
+      "银色园艺机器人",
+      "喷灌头",
+      "番茄藤",
+      "城市天际线"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with warm orange firelight; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "warm orange firelight look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "warm orange firelight"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00028_T7_0056",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00028_T5_0057",
+    "video_id": "00028",
+    "source_video": "00028.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 60
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 61,
+        "frame_end": 103
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 104,
+        "frame_end": 144
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 145,
+        "frame_end": 192
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 193,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "Short-haired gardener in light blue shirt and navy blue pants, main protagonist, appears in shots 1, 3, 4, 5"
+      },
+      {
+        "id": "R1",
+        "desc": "Small white and silver gardening robot with extendable arm and screen, main protagonist, appears in all shots"
+      },
+      {
+        "id": "B1",
+        "desc": "Black delivery drone flying in background sky, dynamic background entity, appears in shots 1 and 5"
+      }
+    ],
+    "key_objects": [
+      "屋顶菜箱",
+      "银色园艺机器人",
+      "喷灌头",
+      "番茄藤",
+      "城市天际线"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with deep blue midnight light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "deep blue midnight light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "deep blue midnight light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00028_T7_0057",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00029_T5_0058",
+    "video_id": "00029",
+    "source_video": "00029.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 98
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 99,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "蓝色细长人形外星旅行者，拖着灰色圆形行李箱，主角之一，出现在镜头1和5"
+      },
+      {
+        "id": "C2",
+        "desc": "绿色三眼外星角色，有三只眼睛和微笑表情，出现在镜头2"
+      },
+      {
+        "id": "R1",
+        "desc": "灰色带橙色细节的维修机器人，手持焊接喷枪，出现在镜头3"
+      },
+      {
+        "id": "R2",
+        "desc": "白色圆形清洁机器人，带蓝色眼睛，安装在墙上，出现在镜头2"
+      },
+      {
+        "id": "R3",
+        "desc": "浅蓝色机器人手臂，带蓝色眼睛，用于操作登机屏幕，出现在镜头5"
+      },
+      {
+        "id": "G1",
+        "desc": "多种颜色和形状的外星旅客群体，坐在彩色座椅上，出现在镜头1和4"
+      },
+      {
+        "id": "B1",
+        "desc": "绿色高个外星背景角色，站在登机口旁，出现在镜头5"
+      },
+      {
+        "id": "B2",
+        "desc": "紫色锥形头小外星背景角色，站在B1旁边，出现在镜头5"
+      }
+    ],
+    "key_objects": [
+      "圆形宇宙飞船",
+      "圆形行李箱",
+      "行李传送带",
+      "登机屏幕",
+      "发光地板瓷砖",
+      "太空窗户",
+      "棕色背包",
+      "星星贴纸",
+      "焊接喷枪",
+      "彩色座椅",
+      "小型屏幕",
+      "登机口门框",
+      "发光跑道",
+      "天花板灯光",
+      "蓝色排气火焰",
+      "焊接火花"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with pink and teal neon light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "pink and teal neon light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "pink and teal neon light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00029_T7_0058",
+    "original_task_id": "T7"
+  },
+  {
+    "sample_id": "00029_T5_0059",
+    "video_id": "00029",
+    "source_video": "00029.mp4",
+    "shots": [
+      {
+        "shot_id": 1,
+        "frame_start": 0,
+        "frame_end": 68
+      },
+      {
+        "shot_id": 2,
+        "frame_start": 69,
+        "frame_end": 98
+      },
+      {
+        "shot_id": 3,
+        "frame_start": 99,
+        "frame_end": 124
+      },
+      {
+        "shot_id": 4,
+        "frame_start": 125,
+        "frame_end": 172
+      },
+      {
+        "shot_id": 5,
+        "frame_start": 173,
+        "frame_end": 201
+      },
+      {
+        "shot_id": 6,
+        "frame_start": 202,
+        "frame_end": 240
+      }
+    ],
+    "characters": [
+      {
+        "id": "C1",
+        "desc": "蓝色细长人形外星旅行者，拖着灰色圆形行李箱，主角之一，出现在镜头1和5"
+      },
+      {
+        "id": "C2",
+        "desc": "绿色三眼外星角色，有三只眼睛和微笑表情，出现在镜头2"
+      },
+      {
+        "id": "R1",
+        "desc": "灰色带橙色细节的维修机器人，手持焊接喷枪，出现在镜头3"
+      },
+      {
+        "id": "R2",
+        "desc": "白色圆形清洁机器人，带蓝色眼睛，安装在墙上，出现在镜头2"
+      },
+      {
+        "id": "R3",
+        "desc": "浅蓝色机器人手臂，带蓝色眼睛，用于操作登机屏幕，出现在镜头5"
+      },
+      {
+        "id": "G1",
+        "desc": "多种颜色和形状的外星旅客群体，坐在彩色座椅上，出现在镜头1和4"
+      },
+      {
+        "id": "B1",
+        "desc": "绿色高个外星背景角色，站在登机口旁，出现在镜头5"
+      },
+      {
+        "id": "B2",
+        "desc": "紫色锥形头小外星背景角色，站在B1旁边，出现在镜头5"
+      }
+    ],
+    "key_objects": [
+      "圆形宇宙飞船",
+      "圆形行李箱",
+      "行李传送带",
+      "登机屏幕",
+      "发光地板瓷砖",
+      "太空窗户",
+      "棕色背包",
+      "星星贴纸",
+      "焊接喷枪",
+      "彩色座椅",
+      "小型屏幕",
+      "登机口门框",
+      "发光跑道",
+      "天花板灯光",
+      "蓝色排气火焰",
+      "焊接火花"
+    ],
+    "edit": {
+      "task_id": "T5",
+      "instruction": "Re-light the scene with ultraviolet light; keep actions, identities, object layout, framing, and shot order unchanged.",
+      "target_phrase": "ultraviolet light look",
+      "applicable_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "extra": {
+        "render_axis": "lighting",
+        "lighting": "ultraviolet light"
+      },
+      "mask_queries": {
+        "nep_applicable": false,
+        "edit_scope": "global",
+        "edit_type": "lighting_edit",
+        "source_queries": [],
+        "edited_queries": [],
+        "combine": "none",
+        "reason": "Whole-frame lighting edits can legitimately affect the entire frame."
+      }
+    },
+    "original_sample_id": "00029_T7_0059",
+    "original_task_id": "T7"
+  }
+]
